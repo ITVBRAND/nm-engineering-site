@@ -241,19 +241,24 @@
     </div>
 
     <!--products section-->
-    <section class="frame products" id="products">
-        <div class="frame__inner products__inner">
-            <div class="section-head">
-                <div class="section-head__main">
-                    <p class="label eyebrow">Продукты и технические решения</p>
-                    <h2 class="heading-h2 section-head__title">Двигатели, силовые агрегаты и компоненты</h2>
+    <section class="frame products" id="products" data-products-scroll>
+        <div class="products__track frame__inner" data-products-track>
+            <div class="products__head">
+                <div class="section-head">
+                    <div class="section-head__main">
+                        <p class="label eyebrow">Продукты и технические решения</p>
+                        <h2 class="heading-h2 section-head__title">Двигатели, силовые агрегаты и компоненты</h2>
+                    </div>
+                    <p class="body section-head__summary">
+                        <span class="label section-head__arrow">→</span>
+                        Пять направлений для транспортных и промышленных задач: от автомобильных и судовых двигателей до отдельных компонентов и технических решений.
+                    </p>
                 </div>
-                <p class="body section-head__summary">
-                    <span class="label section-head__arrow">→</span>
-                    Пять направлений для транспортных и промышленных задач: от автомобильных и судовых двигателей до отдельных компонентов и технических решений.
-                </p>
             </div>
-            <article class="products-card">
+            <div class="products__pin">
+                <div class="products__body">
+                    <div class="products__stage" data-products-stage>
+                        <article class="products-card">
                 <div class="products-card__copy">
                     <div class="products-card__features">
                         <p class="label products-card__kicker">NM Automotive</p>
@@ -270,8 +275,8 @@
                     <span class="corner corner--tl"></span>
                     <span class="corner corner--br"></span>
                 </div>
-            </article>
-            <article class="products-card">
+                        </article>
+                        <article class="products-card">
                 <div class="products-card__copy">
                     <div class="products-card__features">
                         <p class="label products-card__kicker">NM Marine</p>
@@ -343,6 +348,9 @@
                     <span class="corner corner--br"></span>
                 </div>
             </article>
+                    </div>
+                </div>
+            </div>
         </div>
     </section>
 
@@ -904,5 +912,6 @@
     <script src="assets/js/smooth-scroll.js"></script>
     <script src="assets/js/header.js"></script>
     <script src="assets/js/process.js"></script>
+    <script src="assets/js/products-scroll.js"></script>
 </body>
 </html>
