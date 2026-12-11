@@ -1,0 +1,51 @@
+---
+description: Стандарты HTML/CSS/JS вёрстки проекта NM-MY
+globs: "**/*.html,assets/**/*.css,assets/**/*.js"
+alwaysApply: false
+---
+
+# Вёрстка NM-MY
+
+## Структура проекта
+
+- HTML-страницы в корне: `index.html`, `archive-post.html`, `single-post.html` (kebab-case).
+- Стили: `assets/css/` — `normalize.css`, `fonts.css`, `global.css`; блоки — `header.css`, `footer.css`; секции страницы — `assets/css/section/<name>.css`.
+- Скрипты по блокам: `assets/js/<block>.js`.
+- Медиа: `assets/img/`, шрифты: `assets/fonts/`.
+
+Порядок подключения CSS в `<head>`: внешний `medeo.css` → normalize → fonts → global → CSS блока/секции.
+
+## HTML
+
+- Отступ **4 пробела**. `<!DOCTYPE html>`, `lang="en"`.
+- Секции помечать комментариями: `<!--header-->`, `<!--hero section-->` (строчные, без лишних слов).
+- Семантика: `header`, `nav`, кнопки через `button`, логотип — ссылка + **inline SVG** (не `<img>` для лого).
+- Имена блоков: префикс секции + дефис (`header-logo`, `header-btn`). Вложенные элементы навигации — **BEM**: `header-nav__link`, `header-burger__btn`.
+- Кнопки из UI-kit: классы `btn`, модификатор `btn--primary` / `btn--secondary`, типографика — утилита `button` (например: `class="btn button btn--primary header-btn"`).
+- Текст внутри интерактивных элементов — с переносом на отдельную строку с отступом.
+
+```html
+<!--hero section-->
+<section class="hero">
+    <h1 class="heading-h1 hero__title">
+        Заголовок
+    </h1>
+</section>
+```
+
+## CSS
+
+- Отступ **4 пробела**. После `{` у крупных блоков (`:root`) — пустая строка.
+- Цвета и токены: `--clr-<группа>-<роль>` в `global.css`; типографика — переменные и классы в `fonts.css` (`--heading-h1-size`, `.heading-h1`, `.body`, `.button`, `.label`, `.contact`).
+- Секции в файле: комментарии `/*global*/`, `/*buttons*/`, пары `/*heading-start*/` … `/*heading-end*/`.
+- **Fluid desktop**: размеры от макета 1440px — `calc(<px> / 1440 * 100vw)`. На планшете/мобиле: `@media screen and (max-width: 1024px)` — те же токены переопределять в **px** внутри `:root`.
+- Модификаторы BEM через `--`: `.btn--primary`, псевдоэлементы для иконок (`::before`, `background-image: url(../img/...)`).
+- Между логическими группами свойств — пустая строка; переходы: `transition: .3s ease-in-out;`.
+- Файл блока: корневой селектор пустой или с минимумом правил; дочерние классы перечислять плоским списком (как в `header.css`), без глубокой вложенности селекторов.
+- Не дублировать типографику сырыми `font-size` — использовать переменные/классы из `fonts.css` и токены из `global.css`.
+
+## Именование и ограничения
+
+- Не использовать inline-стили и лишние обёртки без класса.
+- Пути в CSS к ассетам: `../img/`, `../fonts/` относительно файла в `assets/css/`.
+- Новые секции: placeholder-комментарий в `index.html` + при необходимости `assets/css/section/<section>.css` и подключение после глобальных стилей.

@@ -1,0 +1,133 @@
+.team__inner {
+    display: flex;
+    flex-direction: column;
+    gap: calc(48 / 1440 * 100vw);
+
+    padding: calc(42 / 1440 * 100vw);
+}
+
+.team__grid {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: calc(16 / 1440 * 100vw);
+}
+
+.team-card {
+    display: flex;
+    flex-direction: column;
+    gap: calc(12 / 1440 * 100vw);
+}
+
+.team-card__photo {
+    aspect-ratio: 1;
+    overflow: hidden;
+
+    border-radius: calc(4 / 1440 * 100vw);
+    background-color: var(--clr-back-secondary);
+}
+
+.team-card__photo img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    object-position: center top;
+}
+
+.team-card__name {
+    text-transform: uppercase;
+}
+
+.team-card__role {
+    color: var(--clr-text-secondary);
+}
+
+.team-approach {
+    display: grid;
+    grid-template-columns: calc(360 / 1440 * 100vw) 1fr;
+    gap: calc(60 / 1440 * 100vw);
+
+    padding-top: calc(32 / 1440 * 100vw);
+
+    border-top: 1px solid var(--clr-border-default);
+}
+
+.team-approach__intro {
+    display: flex;
+    flex-direction: column;
+    gap: calc(16 / 1440 * 100vw);
+}
+
+.team-approach__label {
+    text-transform: uppercase;
+}
+
+.team-approach__title {
+    text-transform: uppercase;
+}
+
+.team-approach__lead,
+.team-approach__note {
+    color: var(--clr-text-secondary);
+}
+
+.team-approach__list {
+    display: flex;
+    flex-direction: column;
+}
+
+.team-approach__item {
+    display: flex;
+    align-items: center;
+    gap: calc(16 / 1440 * 100vw);
+
+    padding-block: calc(14 / 1440 * 100vw);
+
+    border-top: 1px solid var(--clr-border-default);
+    text-transform: uppercase;
+}
+
+.team-approach__item:last-child {
+    border-bottom: 1px solid var(--clr-border-default);
+}
+
+.team-approach__index {
+    width: calc(48 / 1440 * 100vw);
+
+    color: var(--clr-text-accent);
+}
+
+.team-approach__note {
+    max-width: calc(520 / 1440 * 100vw);
+    margin-top: calc(24 / 1440 * 100vw);
+}
+
+@media screen and (max-width: 1024px) {
+
+    .team__inner {
+        gap: 32px;
+
+        padding: 48px 0 24px;
+    }
+
+    .team__grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 24px 12px;
+    }
+
+    .team-card__photo {
+        border-radius: 4px;
+    }
+
+    .team-approach {
+        grid-template-columns: 1fr;
+        gap: 24px;
+
+        padding-top: 24px;
+    }
+
+    .team-approach__index {
+        width: 48px;
+    }
+
+}

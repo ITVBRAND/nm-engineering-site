@@ -1,0 +1,137 @@
+.post-header {
+    border-top: 1px solid var(--clr-border-default);
+}
+
+.post-header__inner {
+    display: flex;
+    flex-direction: column;
+    gap: calc(32 / 1440 * 100vw);
+
+    padding: calc(42 / 1440 * 100vw);
+}
+
+.post-header__breadcrumbs {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: calc(12 / 1440 * 100vw);
+
+    color: var(--clr-text-secondary);
+    text-transform: uppercase;
+}
+
+.post-header__breadcrumbs a {
+    color: inherit;
+    transition: color .3s ease-in-out;
+}
+
+.post-header__breadcrumbs a:hover {
+    color: var(--clr-text-primary);
+}
+
+.post-header__breadcrumbs [aria-current="page"] {
+    color: var(--clr-text-primary);
+}
+
+.post-header__meta {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: calc(20 / 1440 * 100vw);
+
+    width: 100%;
+}
+
+.post-header__category {
+    display: flex;
+    align-items: center;
+    gap: calc(20 / 1440 * 100vw);
+
+    color: var(--clr-text-accent);
+    text-transform: uppercase;
+}
+
+.post-header__marker {
+    width: calc(10 / 1440 * 100vw);
+    height: calc(10 / 1440 * 100vw);
+    flex-shrink: 0;
+
+    border-radius: 50%;
+    background-color: var(--clr-brand-red);
+}
+
+.post-header__date {
+    color: var(--clr-text-secondary);
+    text-transform: uppercase;
+    white-space: nowrap;
+}
+
+.post-header__intro {
+    display: flex;
+    flex-direction: column;
+    gap: calc(22 / 1440 * 100vw);
+
+    width: 100%;
+}
+
+.post-header__title {
+    text-transform: uppercase;
+}
+
+.post-header__lead {
+    max-width: calc(607 / 1440 * 100vw);
+
+    color: var(--clr-text-secondary);
+}
+
+.post-header__figure {
+    display: flex;
+    flex-direction: column;
+    gap: calc(16 / 1440 * 100vw);
+
+    width: 100%;
+}
+
+.post-header__cover {
+    height: calc(460 / 1440 * 100vw);
+}
+
+.post-header__caption {
+    color: var(--clr-text-secondary);
+    text-transform: uppercase;
+}
+
+@media screen and (max-width: 1024px) {
+
+    .post-header__inner {
+        gap: 24px;
+
+        padding: 48px 0;
+    }
+
+    .post-header__breadcrumbs {
+        gap: 8px;
+    }
+
+    .post-header__category {
+        gap: 12px;
+    }
+
+    .post-header__marker {
+        width: 10px;
+        height: 10px;
+    }
+
+    .post-header__intro {
+        gap: 20px;
+    }
+
+    .post-header__lead {
+        max-width: none;
+    }
+
+    .post-header__cover {
+        height: 206px;
+    }
+
+}

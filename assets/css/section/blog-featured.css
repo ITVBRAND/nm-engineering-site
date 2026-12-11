@@ -1,0 +1,113 @@
+.blog-featured__inner {
+    padding: calc(42 / 1440 * 100vw);
+}
+
+.blog-featured__layout {
+    display: flex;
+    gap: calc(20 / 1440 * 100vw);
+}
+
+.blog-featured__media {
+    flex: 1;
+    min-height: calc(420 / 1440 * 100vw);
+}
+
+.blog-featured__copy {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: calc(20 / 1440 * 100vw);
+
+    width: calc(400 / 1440 * 100vw);
+    min-height: calc(420 / 1440 * 100vw);
+}
+
+.blog-featured__body {
+    display: flex;
+    flex-direction: column;
+    gap: calc(20 / 1440 * 100vw);
+}
+
+.blog-featured__heading {
+    display: flex;
+    flex-direction: column;
+    gap: calc(14 / 1440 * 100vw);
+}
+
+.blog-featured__meta {
+    display: flex;
+    gap: calc(20 / 1440 * 100vw);
+
+    color: var(--clr-text-muted);
+    text-transform: uppercase;
+}
+
+.blog-featured__meta-mobile {
+    display: none;
+
+    color: var(--clr-text-accent);
+}
+
+.blog-featured__date {
+    color: var(--clr-text-accent);
+}
+
+.blog-featured__title {
+    text-transform: uppercase;
+}
+
+.blog-featured__text {
+    color: var(--clr-text-muted);
+}
+
+.blog-featured__more {
+    color: var(--clr-text-primary);
+    text-transform: uppercase;
+}
+
+.blog-featured__more-mobile {
+    display: none;
+}
+
+@media screen and (max-width: 1024px) {
+
+    .blog-featured__inner {
+        padding: 48px 0;
+    }
+
+    .blog-featured__layout {
+        flex-direction: column;
+        gap: 24px;
+    }
+
+    .blog-featured__media {
+        min-height: 206px;
+    }
+
+    .blog-featured__copy {
+        width: 100%;
+        min-height: auto;
+        gap: 24px;
+    }
+
+    .blog-featured__meta-desktop {
+        display: none;
+    }
+
+    .blog-featured__meta-mobile {
+        display: block;
+    }
+
+    .blog-featured__text {
+        color: var(--clr-text-primary);
+    }
+
+    .blog-featured__more-desktop {
+        display: none;
+    }
+
+    .blog-featured__more-mobile {
+        display: inline;
+    }
+
+}

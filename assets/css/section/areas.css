@@ -1,0 +1,92 @@
+.areas {
+    border-top: 1px solid var(--clr-border-default);
+}
+
+.areas__grid {
+    display: flex;
+    gap: calc(20 / 1440 * 100vw);
+
+    padding: calc(42 / 1440 * 100vw);
+}
+
+.areas-card {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    justify-content: space-between;
+
+    min-height: calc(226 / 1440 * 100vw);
+    padding: calc(20 / 1440 * 100vw);
+
+    color: var(--clr-text-primary);
+
+    border: 1px solid var(--clr-border-strong);
+    border-radius: calc(4 / 1440 * 100vw);
+
+    transition: .3s ease-in-out;
+}
+
+.areas-card__mark {
+    width: calc(15 / 1440 * 100vw);
+    height: calc(15 / 1440 * 100vw);
+    margin-bottom: calc(40 / 1440 * 100vw);
+
+    background-image: url(../../img/plus_black.svg);
+    background-repeat: no-repeat;
+    background-size: contain;
+
+    transition: .3s ease-in-out;
+}
+
+.areas-card__title {
+    text-transform: uppercase;
+}
+
+.areas-card__text {
+    color: var(--clr-text-secondary);
+    transition: .3s ease-in-out;
+}
+
+.areas-card:hover {
+    color: var(--clr-back-white);
+    border: 1px solid var(--clr-interective-hover);
+    background-color: var(--clr-interective-hover);
+}
+
+.areas-card:hover .areas-card__text {
+    color: var(--clr-back-white);
+}
+
+.areas-card:hover .areas-card__mark {
+    background-image: url(../../img/plus.svg);
+}
+
+@media screen and (max-width: 1024px) {
+
+    .areas__grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+
+        padding: 48px 0;
+    }
+
+    .areas-card {
+        min-height: 184px;
+        padding: 16px;
+
+        border-radius: 4px;
+    }
+
+    .areas-card:last-child {
+        grid-column: 1 / -1;
+        min-height: 141px;
+    }
+
+    .areas-card__mark {
+        width: 15px;
+        height: 15px;
+        margin-bottom: 24px;
+    }
+
+}

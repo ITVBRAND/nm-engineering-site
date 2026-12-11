@@ -1,0 +1,169 @@
+@font-face {
+    font-family: "Medeo Sans";
+    src: url("../fonts/MedeoSansVariable.woff2") format("woff2");
+    font-weight: 100 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Medeo Sans";
+    src: url("../fonts/MedeoSansVariable-Italic.woff2") format("woff2");
+    font-weight: 100 900;
+    font-style: italic;
+    font-display: swap;
+}
+
+:root {
+    --font-sans: "Medeo Sans", "Segoe UI", sans-serif;
+    --font-mono: "Medeo Mono", "IBM Plex Mono", ui-monospace, monospace;
+
+    /*heading-start*/
+
+    --heading-h1-size: calc(48 / 1440 * 100vw);
+    --heading-h1-line-height: calc(56 / 1440 * 100vw);
+    --heading-h1-font-weight: 500;
+
+    --heading-h2-size: calc(36 / 1440 * 100vw);
+    --heading-h2-line-height: calc(44 / 1440 * 100vw);
+    --heading-h2-font-weight: 500;
+
+    --heading-h3-size: calc(22 / 1440 * 100vw);
+    --heading-h3-line-height: calc(28 / 1440 * 100vw);
+    --heading-h3-font-weight: 500;
+
+    --heading-h4-size: calc(18 / 1440 * 100vw);
+    --heading-h4-line-height: calc(24 / 1440 * 100vw);
+    --heading-h4-font-weight: 500;
+
+    /*heading-end*/
+
+    /*other-typography-start*/
+
+    --body-size: calc(14 / 1440 * 100vw);
+    --body-line-height: calc(20 / 1440 * 100vw);
+    --body-font-weight: 400;
+
+    --label-size: calc(11 / 1440 * 100vw);
+    --label-line-height: calc(16 / 1440 * 100vw);
+    --label-font-weight: 400;
+    --label-letter-spacing: 0.05em;
+
+    --button-size: calc(14 / 1440 * 100vw);
+    --button-line-height: calc(20 / 1440 * 100vw);
+    --button-font-weight: 500;
+
+    --contact-size: calc(16 / 1440 * 100vw);
+    --contact-line-height: calc(24 / 1440 * 100vw);
+    --contact-font-weight: 500;
+
+    /*other-typography-end*/
+
+}
+
+body {
+    font-family: var(--font-sans);
+}
+
+/*heading-start*/
+
+.heading-h1 {
+    font-size: var(--heading-h1-size);
+    line-height: var(--heading-h1-line-height);
+    font-weight: var(--heading-h1-font-weight);
+}
+
+.heading-h2 {
+    font-size: var(--heading-h2-size);
+    line-height: var(--heading-h2-line-height);
+    font-weight: var(--heading-h2-font-weight);
+}
+
+.heading-h3 {
+    font-size: var(--heading-h3-size);
+    line-height: var(--heading-h3-line-height);
+    font-weight: var(--heading-h3-font-weight);
+}
+
+.heading-h4 {
+    font-size: var(--heading-h4-size);
+    line-height: var(--heading-h4-line-height);
+    font-weight: var(--heading-h4-font-weight);
+}
+
+/*heading-end*/
+
+/*other-typography-start*/
+
+.body {
+    font-size: var(--body-size);
+    line-height: var(--body-line-height);
+    font-weight: var(--body-font-weight);
+}
+
+.button {
+    font-size: var(--button-size);
+    line-height: var(--button-line-height);
+    font-weight: var(--button-font-weight);
+}
+
+.label {
+    font-size: var(--label-size);
+    line-height: var(--label-line-height);
+    font-weight: var(--label-font-weight);
+    letter-spacing: var(--label-letter-spacing);
+}
+
+.contact {
+    font-size: var(--contact-size);
+    line-height: var(--contact-line-height);
+    font-weight: var(--contact-font-weight);
+}
+
+@media screen and (max-width: 1024px) {
+
+    :root {
+
+        /*heading-start*/
+
+        --heading-h1-size: 32px;
+        --heading-h1-line-height: 36px;
+        --heading-h1-font-weight: 500;
+    
+        --heading-h2-size: 24px;
+        --heading-h2-line-height: 30px;
+        --heading-h2-font-weight: 500;
+    
+        --heading-h3-size: 18px;
+        --heading-h3-line-height: 24px;
+        --heading-h3-font-weight: 500;
+    
+        --heading-h4-size: 14px;
+        --heading-h4-line-height: 18px;
+        --heading-h4-font-weight: 500;
+
+        /*heading-end*/
+
+        /*other-typography-start*/
+    
+        --body-size: 13px;
+        --body-line-height: 18px;
+        --body-font-weight: 400;
+    
+        --button-size: 14px;
+        --button-line-height: 20px;
+        --button-font-weight: 500;
+    
+        --label-size: 11px;
+        --label-line-height: 16px;
+        --label-font-weight: 400;
+    
+        --contact-size: 16px;
+        --contact-line-height: 24px;
+        --contact-font-weight: 500;
+    
+        /*other-typography-end*/
+
+    }
+
+}

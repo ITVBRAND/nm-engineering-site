@@ -1,0 +1,116 @@
+.blog-filters__inner {
+    display: flex;
+    flex-direction: column;
+    gap: calc(24 / 1440 * 100vw);
+
+    padding: calc(42 / 1440 * 100vw);
+}
+
+.blog-filters__title {
+    text-transform: uppercase;
+}
+
+.blog-filters__bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: calc(20 / 1440 * 100vw);
+}
+
+.blog-filters__group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: calc(10 / 1440 * 100vw);
+}
+
+.blog-filters__index {
+    flex-shrink: 0;
+
+    color: var(--clr-text-accent);
+    text-transform: uppercase;
+}
+
+.blog-filter {
+    display: flex;
+    align-items: center;
+    gap: calc(20 / 1440 * 100vw);
+
+    height: calc(40 / 1440 * 100vw);
+    padding-inline: calc(15 / 1440 * 100vw);
+
+    color: var(--clr-text-primary);
+    border: 1px solid var(--clr-text-muted);
+    border-radius: calc(4 / 1440 * 100vw);
+
+    transition: .3s ease-in-out;
+}
+
+.blog-filter::before {
+    content: "";
+
+    flex-shrink: 0;
+    width: calc(15 / 1440 * 100vw);
+    height: calc(15 / 1440 * 100vw);
+
+    background-image: url(../img/plus_black.svg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.blog-filter:hover {
+    background-color: var(--clr-back-secondary);
+}
+
+.blog-filter--active {
+    color: var(--clr-back-white);
+    background-color: var(--clr-text-primary);
+    border-color: var(--clr-text-primary);
+}
+
+.blog-filter--active::before {
+    background-image: url(../img/plus.svg);
+}
+
+.blog-filter--active:hover {
+    background-color: var(--clr-text-primary);
+}
+
+@media screen and (max-width: 1024px) {
+
+    .blog-filters__inner {
+        gap: 24px;
+
+        padding: 48px 0;
+    }
+
+    .blog-filters__bar {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .blog-filters__index {
+        display: none;
+    }
+
+    .blog-filters__group {
+        flex-wrap: nowrap;
+        width: 100%;
+        overflow-x: auto;
+        padding-bottom: 4px;
+    }
+
+    .blog-filter {
+        flex-shrink: 0;
+
+        height: 40px;
+        padding-inline: 15px;
+        border-radius: 4px;
+    }
+
+    .blog-filter::before {
+        width: 15px;
+        height: 15px;
+    }
+
+}

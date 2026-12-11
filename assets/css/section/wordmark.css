@@ -1,0 +1,25 @@
+.wordmark__inner {
+    padding: calc(32 / 1440 * 100vw);
+}
+
+.wordmark__art {
+    display: block;
+
+    width: 100%;
+    height: calc(82 / 1440 * 100vw);
+
+    object-fit: contain;
+    object-position: left center;
+}
+
+@media screen and (max-width: 1024px) {
+
+    .wordmark__inner {
+        padding: 12px 0;
+    }
+
+    .wordmark__art {
+        height: 24px;
+    }
+
+}

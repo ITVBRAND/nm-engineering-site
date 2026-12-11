@@ -1,0 +1,250 @@
+.footer-main {
+    display: flex;
+
+    height: calc(400 / 1440 * 100vw);
+}
+
+.footer-brand,
+.footer-contacts {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    width: calc(340 / 1440 * 100vw);
+    padding: calc(42 / 1440 * 100vw);
+}
+
+.footer-brand {
+    border-right: 1px solid var(--clr-border-default);
+}
+
+.footer-contacts {
+    border-left: 1px solid var(--clr-border-default);
+}
+
+.footer-logo {
+    display: flex;
+    align-items: flex-end;
+    gap: calc(6 / 1440 * 100vw);
+}
+
+.footer-logo img {
+    height: calc(33 / 1440 * 100vw);
+    width: auto;
+}
+
+.footer-brand__text {
+    color: var(--clr-text-muted);
+}
+
+.footer-nav {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    gap: calc(24 / 1440 * 100vw);
+
+    padding: calc(42 / 1440 * 100vw);
+}
+
+.footer-nav__label {
+    color: var(--clr-text-muted);
+    text-transform: uppercase;
+}
+
+.footer-nav__link {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    height: calc(35 / 1440 * 100vw);
+
+    color: var(--clr-text-primary);
+    text-transform: uppercase;
+
+    transition: .3s ease-in-out;
+}
+
+.footer-nav__link::after {
+    content: "";
+
+    width: calc(13 / 1440 * 100vw);
+    height: calc(11 / 1440 * 100vw);
+
+    background-image: url(../img/arrow.svg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+
+    transition: .3s ease-in-out;
+}
+
+.footer-nav__link:hover {
+    color: var(--clr-brand-red);
+}
+
+.footer-contacts__group {
+    display: flex;
+    flex-direction: column;
+    gap: calc(16 / 1440 * 100vw);
+}
+
+.footer-contacts__item {
+    display: flex;
+    flex-direction: column;
+    gap: calc(6 / 1440 * 100vw);
+}
+
+.footer-contacts__label {
+    color: var(--clr-text-muted);
+    text-transform: uppercase;
+}
+
+.footer-contacts__value {
+    color: var(--clr-text-primary);
+    text-transform: uppercase;
+}
+
+.footer-socials {
+    display: flex;
+    gap: calc(6 / 1440 * 100vw);
+}
+
+.footer-socials__link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: calc(33 / 1440 * 100vw);
+    height: calc(33 / 1440 * 100vw);
+
+    border-radius: calc(4 / 1440 * 100vw);
+    background-color: var(--clr-brand-red);
+
+    transition: .3s ease-in-out;
+}
+
+.footer-socials__link:hover {
+    background-color: var(--clr-interective-hover);
+}
+
+.footer-socials__link img {
+    width: calc(20 / 1440 * 100vw);
+    height: calc(20 / 1440 * 100vw);
+}
+
+.footer-legal {
+    border-top: 1px solid var(--clr-border-default);
+    border-bottom: 1px solid var(--clr-border-default);
+}
+
+.footer-legal__inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    min-height: calc(64 / 1440 * 100vw);
+    padding: calc(16 / 1440 * 100vw) calc(32 / 1440 * 100vw);
+
+    border-right: 1px solid var(--clr-border-default);
+    border-left: 1px solid var(--clr-border-default);
+}
+
+.footer-legal__copy,
+.footer-legal__policy,
+.footer-legal__agency {
+    width: calc(300 / 1440 * 100vw);
+
+    color: var(--clr-text-muted);
+    text-transform: uppercase;
+}
+
+.footer-legal__policy {
+    text-align: right;
+}
+
+.footer-legal__agency {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: calc(8 / 1440 * 100vw);
+
+    width: auto;
+}
+
+.footer-legal__agency img {
+    width: calc(24 / 1440 * 100vw);
+    height: calc(24 / 1440 * 100vw);
+}
+
+@media screen and (max-width: 1024px) {
+
+    .footer-main {
+        flex-direction: column;
+
+        height: auto;
+    }
+
+    .footer-brand,
+    .footer-contacts,
+    .footer-nav {
+        width: 100%;
+        gap: 24px;
+
+        padding: 32px 0;
+    }
+
+    .footer-brand,
+    .footer-contacts {
+        border: none;
+        border-bottom: 1px solid var(--clr-border-default);
+    }
+
+    .footer-logo img {
+        height: 33px;
+    }
+
+    .footer-nav__link {
+        height: 44px;
+    }
+
+    .footer-nav__link::after {
+        width: 13px;
+        height: 11px;
+    }
+
+    .footer-socials__link {
+        width: 44px;
+        height: 44px;
+
+        border-radius: 4px;
+    }
+
+    .footer-socials__link img {
+        width: 20px;
+        height: 20px;
+    }
+
+    .footer-legal__inner {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 16px;
+
+        padding: 24px 0;
+
+        border: none;
+    }
+
+    .footer-legal__copy,
+    .footer-legal__policy,
+    .footer-legal__agency {
+        width: 100%;
+        text-align: left;
+        justify-content: flex-start;
+    }
+
+    .footer-legal__agency img {
+        width: 24px;
+        height: 24px;
+    }
+
+}
