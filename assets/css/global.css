@@ -343,6 +343,10 @@ img {
         width: 100%;
     }
 
+    .section-head__main {
+        gap: 16px;
+    }
+
     .btn {
         height: 48px;
         justify-content: space-between;
@@ -369,6 +373,10 @@ img {
     .corner--br {
         right: 12px;
         bottom: 12px;
+    }
+
+    .section-head__arrow {
+        display: none;
     }
 
 }

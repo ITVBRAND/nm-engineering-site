@@ -37,15 +37,42 @@
 }
 
 .process__board {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    grid-template-areas:
+        "s1 s2 s3 s4 s5"
+        "bar bar bar bar bar"
+        "hits hits hits hits hits"
+        "t1 t2 t3 t4 t5";
+    column-gap: calc(20 / 1440 * 100vw);
+    row-gap: calc(20 / 1440 * 100vw);
+
     padding: calc(42 / 1440 * 100vw);
 }
 
-.process__steps,
-.process__texts {
-    display: grid;
-    grid-template-columns: repeat(5, 1fr);
-    gap: calc(20 / 1440 * 100vw);
+.process__scroll {
+    display: contents;
 }
+
+.process__panel {
+    display: contents;
+}
+
+.process__panel-bar {
+    display: none;
+}
+
+.process__panel:nth-child(1) .process__step { grid-area: s1; }
+.process__panel:nth-child(2) .process__step { grid-area: s2; }
+.process__panel:nth-child(3) .process__step { grid-area: s3; }
+.process__panel:nth-child(4) .process__step { grid-area: s4; }
+.process__panel:nth-child(5) .process__step { grid-area: s5; }
+
+.process__panel:nth-child(1) .process__text { grid-area: t1; }
+.process__panel:nth-child(2) .process__text { grid-area: t2; }
+.process__panel:nth-child(3) .process__text { grid-area: t3; }
+.process__panel:nth-child(4) .process__text { grid-area: t4; }
+.process__panel:nth-child(5) .process__text { grid-area: t5; }
 
 .process__step {
     display: flex;
@@ -77,8 +104,10 @@
 .process__bar {
     position: relative;
 
+    grid-area: bar;
+
     height: 2px;
-    margin-top: calc(28 / 1440 * 100vw);
+    margin-top: calc(8 / 1440 * 100vw);
 
     background-color: var(--clr-back-secondary);
 }
@@ -99,16 +128,13 @@
 .process__hits {
     display: grid;
     grid-template-columns: repeat(5, 1fr);
+    grid-area: hits;
 
     margin-top: calc(-22 / 1440 * 100vw);
 }
 
 .process__hit {
     height: calc(44 / 1440 * 100vw);
-}
-
-.process__texts {
-    margin-top: calc(20 / 1440 * 100vw);
 }
 
 .process__text {
@@ -128,58 +154,103 @@
 @media screen and (max-width: 1024px) {
 
     .process__pin {
-        position: static;
+        top: 56px;
     }
 
-    .process__intro,
-    .process__board {
-        padding: 48px 0;
+    .process__intro {
+        justify-content: flex-start;
+
+        padding: 48px 0 0;
     }
 
     .process__intro-inner {
-        max-width: none;
+        align-items: flex-start;
         gap: 16px;
+
+        max-width: none;
+
+        text-align: left;
     }
 
-    .process__steps {
-        grid-template-columns: repeat(5, 1fr);
-        gap: 8px;
+    .process__board {
+        display: flex;
+        flex-direction: column;
+        gap: 0;
+
+        padding: 32px 0 48px;
     }
 
-    .process__name,
-    .process__texts {
-        display: none;
+    .process__scroll {
+        display: flex;
+        gap: 16px;
+        align-items: stretch;
+
+        width: 100%;
+        overflow-x: hidden;
+        pointer-events: none;
+    }
+
+    .process__panel {
+        display: flex;
+        flex: 0 0 calc(100% - 56px);
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 16px;
+
+        min-width: 0;
+    }
+
+    .process__panel:last-child {
+        flex-basis: calc(100% - 56px);
+    }
+
+    .process__scroll::after {
+        content: "";
+
+        flex: 0 0 1px;
+    }
+
+    .process__panel-bar {
+        display: block;
+
+        width: 100%;
+        height: 2px;
+
+        background-color: var(--clr-back-secondary);
+    }
+
+    .process__panel-fill {
+        display: block;
+
+        width: 0;
+        height: 100%;
+
+        background-color: var(--clr-brand-red);
+
+        transition: .3s ease-in-out;
+    }
+
+    .process__panel.is-active .process__panel-fill {
+        width: 100%;
     }
 
     .process__step,
     .process__step.is-active {
+        gap: 12px;
+
+        padding-top: 0;
+
         opacity: 1;
     }
 
-    .process__step.is-active .process__index {
-        color: var(--clr-text-accent);
-    }
-
-    .process__step:not(.is-active) .process__index {
-        color: var(--clr-text-muted);
-    }
-
+    .process__text,
     .process__text.is-active {
-        display: block;
-
-        margin-top: 20px;
+        opacity: 1;
     }
 
-    .process__texts {
-        display: block;
-    }
-
-    .process__text {
+    .process__bar,
+    .process__hits {
         display: none;
-    }
-
-    .process__hit {
-        height: 44px;
     }
 
 }

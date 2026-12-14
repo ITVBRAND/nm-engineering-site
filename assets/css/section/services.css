@@ -60,17 +60,20 @@
     }
 
     .services-card {
-        gap: 8px;
-
         padding: 20px 0;
 
-        text-align: left;
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        align-items: center;
+        gap: 8px;
 
+        text-align: left;
         border-bottom: 1px solid var(--clr-border-default);
     }
 
     .services-card__media {
-        display: none;
+        height: 100%;
+        width: 100%;
     }
 
 }

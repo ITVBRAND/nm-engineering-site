@@ -376,29 +376,37 @@
                     <div class="media components-card__media">
                         <img src="assets/img/t1.svg" alt="">
                     </div>
-                    <h3 class="heading-h4 components-card__title">Головки и блоки<br>цилиндров</h3>
-                    <p class="body components-card__text">Компоненты для создания и доработки конструкции двигателя. Доступность конкретных изделий требует подтверждения.</p>
+                    <div class="components-card__article">
+                        <h3 class="heading-h4 components-card__title">Головки и блоки<br>цилиндров</h3>
+                        <p class="body components-card__text">Компоненты для создания и доработки конструкции двигателя. Доступность конкретных изделий требует подтверждения.</p>
+                    </div>
                 </article>
                 <article class="components-card">
                     <div class="media components-card__media">
                         <img src="assets/img/t2.svg" alt="">
                     </div>
-                    <h3 class="heading-h4 components-card__title">Коленчатые<br>валы</h3>
-                    <p class="body components-card__text">Компоненты кривошипно-шатунного механизма для согласованных технических конфигураций.</p>
+                    <div class="components-card__article">
+                        <h3 class="heading-h4 components-card__title">Коленчатые<br>валы</h3>
+                        <p class="body components-card__text">Компоненты кривошипно-шатунного механизма для согласованных технических конфигураций.</p>
+                    </div>
                 </article>
                 <article class="components-card">
                     <div class="media components-card__media components-card__media--crop">
                         <img src="assets/img/t3.svg" alt="">
                     </div>
-                    <h3 class="heading-h4 components-card__title">Распределительные<br>валы</h3>
-                    <p class="body components-card__text">Компоненты газораспределительного механизма под конкретную конструкцию и поставленную задачу.</p>
+                    <div class="components-card__article">
+                        <h3 class="heading-h4 components-card__title">Распределительные<br>валы</h3>
+                        <p class="body components-card__text">Компоненты газораспределительного механизма под конкретную конструкцию и поставленную задачу.</p>
+                    </div>
                 </article>
                 <article class="components-card">
                     <div class="media components-card__media components-card__media--crop">
                         <img src="assets/img/t4.svg" alt="">
                     </div>
-                    <h3 class="heading-h4 components-card__title">Комплекты<br>модернизации</h3>
-                    <p class="body components-card__text">Наборы деталей и технических решений для адаптации существующих двигателей.</p>
+                    <div class="components-card__article">
+                        <h3 class="heading-h4 components-card__title">Комплекты<br>модернизации</h3>
+                        <p class="body components-card__text">Наборы деталей и технических решений для адаптации существующих двигателей.</p>
+                    </div>
                 </article>
             </div>
             <a class="btn button btn--primary section-cta" href="#contact">Обсудить компоненты</a>
@@ -421,27 +429,47 @@
                     </div>
                 </div>
                 <div class="process__board">
-                    <div class="process__steps">
-                        <div class="process__step is-active">
-                            <span class="label process__index">//1</span>
-                            <span class="heading-h3 process__name">Техническая задача</span>
-                        </div>
-                        <div class="process__step">
-                            <span class="label process__index">//2</span>
-                            <span class="heading-h3 process__name">Инженерное решение</span>
-                        </div>
-                        <div class="process__step">
-                            <span class="label process__index">//3</span>
-                            <span class="heading-h3 process__name">Опытный образец</span>
-                        </div>
-                        <div class="process__step">
-                            <span class="label process__index">//4</span>
-                            <span class="heading-h3 process__name">Испытания и доводка</span>
-                        </div>
-                        <div class="process__step">
-                            <span class="label process__index">//5</span>
-                            <span class="heading-h3 process__name">Подготовка к повторному выпуску</span>
-                        </div>
+                    <div class="process__scroll" data-process-scroll tabindex="0">
+                        <article class="process__panel is-active">
+                            <div class="process__step is-active">
+                                <span class="label process__index">//1</span>
+                                <span class="heading-h3 process__name">Техническая задача</span>
+                            </div>
+                            <div class="process__panel-bar" aria-hidden="true"><span class="process__panel-fill"></span></div>
+                            <p class="body process__text is-active">Определяем назначение изделия, требования к характеристикам, режимам работы и условиям эксплуатации.</p>
+                        </article>
+                        <article class="process__panel">
+                            <div class="process__step">
+                                <span class="label process__index">//2</span>
+                                <span class="heading-h3 process__name">Инженерное решение</span>
+                            </div>
+                            <div class="process__panel-bar" aria-hidden="true"><span class="process__panel-fill"></span></div>
+                            <p class="body process__text">Разрабатываем конструкцию, подбираем компоненты и определяем техническую конфигурацию.</p>
+                        </article>
+                        <article class="process__panel">
+                            <div class="process__step">
+                                <span class="label process__index">//3</span>
+                                <span class="heading-h3 process__name">Опытный образец</span>
+                            </div>
+                            <div class="process__panel-bar" aria-hidden="true"><span class="process__panel-fill"></span></div>
+                            <p class="body process__text">Реализуем решение в физическом изделии и проверяем его собираемость и работоспособность.</p>
+                        </article>
+                        <article class="process__panel">
+                            <div class="process__step">
+                                <span class="label process__index">//4</span>
+                                <span class="heading-h3 process__name">Испытания и доводка</span>
+                            </div>
+                            <div class="process__panel-bar" aria-hidden="true"><span class="process__panel-fill"></span></div>
+                            <p class="body process__text">Измеряем характеристики, анализируем результаты, при необходимости корректируем конструкцию.</p>
+                        </article>
+                        <article class="process__panel">
+                            <div class="process__step">
+                                <span class="label process__index">//5</span>
+                                <span class="heading-h3 process__name">Подготовка к повторному выпуску</span>
+                            </div>
+                            <div class="process__panel-bar" aria-hidden="true"><span class="process__panel-fill"></span></div>
+                            <p class="body process__text">Фиксируем конфигурацию и технические требования, необходимые для воспроизводимого изготовления.</p>
+                        </article>
                     </div>
                     <div class="process__bar"><span class="process__fill"></span></div>
                     <div class="process__hits">
@@ -450,13 +478,6 @@
                         <button class="process__hit" type="button" aria-label="Этап 3"></button>
                         <button class="process__hit" type="button" aria-label="Этап 4"></button>
                         <button class="process__hit" type="button" aria-label="Этап 5"></button>
-                    </div>
-                    <div class="process__texts">
-                        <p class="body process__text is-active">Определяем назначение изделия, требования к характеристикам, режимам работы и условиям эксплуатации.</p>
-                        <p class="body process__text">Разрабатываем конструкцию, подбираем компоненты и определяем техническую конфигурацию.</p>
-                        <p class="body process__text">Реализуем решение в физическом изделии и проверяем его собираемость и работоспособность.</p>
-                        <p class="body process__text">Измеряем характеристики, анализируем результаты, при необходимости корректируем конструкцию.</p>
-                        <p class="body process__text">Фиксируем конфигурацию и технические требования, необходимые для воспроизводимого изготовления.</p>
                     </div>
                 </div>
             </div>
@@ -487,8 +508,10 @@
                             <img src="assets/img/s1.svg" alt="">
                         </div>
                     </div>
-                    <h3 class="heading-h4 services-card__title">Исследование технической задачи</h3>
-                    <p class="body services-card__text">Анализ исходной конструкции, требований, ограничений и возможных подходов к решению.</p>
+                    <div class="services-card__article">
+                        <h3 class="heading-h4 services-card__title">Исследование технической задачи</h3>
+                        <p class="body services-card__text">Анализ исходной конструкции, требований, ограничений и возможных подходов к решению.</p>
+                    </div>
                 </article>
                 <article class="services-card">
                     <div class="services-card__wrap">
@@ -496,8 +519,10 @@
                             <img src="assets/img/s2.svg" alt="">
                         </div>
                     </div>
-                    <h3 class="heading-h4 services-card__title">Проектирование и адаптация</h3>
-                    <p class="body services-card__text">Разрабатываем конструкцию, подбираем компоненты и определяем техническую конфигурацию.</p>
+                    <div class="services-card__article">
+                        <h3 class="heading-h4 services-card__title">Проектирование и адаптация</h3>
+                        <p class="body services-card__text">Разрабатываем конструкцию, подбираем компоненты и определяем техническую конфигурацию.</p>
+                    </div>
                 </article>
                 <article class="services-card">
                     <div class="services-card__wrap">
@@ -505,8 +530,10 @@
                             <img src="assets/img/s3.svg" alt="">
                         </div>
                     </div>
-                    <h3 class="heading-h4 services-card__title">Опытный образец</h3>
-                    <p class="body services-card__text">Реализуем решение в физическом изделии и проверяем его собираемость и работоспособность.</p>
+                    <div class="services-card__article">
+                        <h3 class="heading-h4 services-card__title">Опытный образец</h3>
+                        <p class="body services-card__text">Реализуем решение в физическом изделии и проверяем его собираемость и работоспособность.</p>
+                    </div>
                 </article>
                 <article class="services-card">
                     <div class="services-card__wrap">
@@ -514,8 +541,10 @@
                             <img src="assets/img/s4.svg" alt="">
                         </div>
                     </div>
-                    <h3 class="heading-h4 services-card__title">Испытания и доводка</h3>
-                    <p class="body services-card__text">Измеряем характеристики, анализируем результаты и при необходимости корректируем конструкцию.</p>
+                    <div class="services-card__article">
+                        <h3 class="heading-h4 services-card__title">Испытания и доводка</h3>
+                        <p class="body services-card__text">Измеряем характеристики, анализируем результаты и при необходимости корректируем конструкцию.</p>
+                    </div>
                 </article>
             </div>
             <a class="btn button btn--primary section-cta" href="#contact">Обсудить разработку</a>

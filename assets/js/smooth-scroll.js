@@ -10,6 +10,8 @@
             wheelMultiplier: 1,
         });
 
+        window.__nmLenis = lenis;
+
         document.documentElement.classList.add("has-lenis");
 
         const tick = (time) => {

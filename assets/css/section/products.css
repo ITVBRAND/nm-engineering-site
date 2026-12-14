@@ -13,7 +13,7 @@
     align-items: start;
 }
 
-.products-card + .products-card {
+.products-card {
     margin-top: calc(60 / 1440 * 100vw);
 }
 
@@ -60,37 +60,6 @@
 
 .products-card__media img {
     object-fit: contain;
-}
-
-@media screen and (max-width: 1024px) {
-
-    .products__head {
-        padding: 48px 0 32px;
-    }
-
-    .products__body {
-        padding: 0 0 48px;
-    }
-
-    .products-card,
-    .products-card + .products-card {
-        display: flex;
-        flex-direction: column;
-        gap: 24px;
-
-        margin-top: 48px;
-    }
-
-    .products-card:first-of-type {
-        margin-top: 0;
-    }
-
-    .products-card__media {
-        order: -1;
-
-        height: 280px;
-    }
-
 }
 
 /* scroll-driven card storytelling (enhanced via products-scroll.js) */
@@ -173,7 +142,7 @@
     pointer-events: auto;
 }
 
-@media screen and (max-width: 1024px) {
+@media (prefers-reduced-motion: reduce) {
 
     .products.is-enhanced .products__pin {
         position: relative;
@@ -192,7 +161,37 @@
 
 }
 
-@media (prefers-reduced-motion: reduce) {
+@media screen and (max-width: 1024px) {
+
+    .products__head {
+        padding: 48px 0 32px;
+    }
+
+    .products__body {
+        padding: 0 0 48px;
+    }
+
+    .products-card {
+        margin-top: 0;
+
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 24px;
+    }
+
+    .products-card:first-of-type {
+        margin-top: 0;
+    }
+
+    .products-card__media {
+        order: -1;
+
+        height: 100%;
+    }
+
+    .products-card__features {
+        height: auto;
+    }
 
     .products.is-enhanced .products__pin {
         position: relative;
@@ -209,4 +208,47 @@
         opacity: 1;
     }
 
+    .products-card__copy {
+        height: 100%;
+        justify-content: space-between;
+    }
+
+    .products__stage {
+        display: flex;
+        flex-direction: column;
+        gap: 96px;
+    }
+
+    .products-card__copy {
+        gap: 40px;
+    }
+
+    .products-card__features {
+        gap: 0;
+    }
+
+    .products-card__kicker {
+        margin-bottom: 12px;
+    }
+
+    .products-card__title {
+        margin-bottom: 12px;
+    }
+
+    .products-card__text {
+        margin-bottom: 20px;
+    }
+
+    .products-card__feature:not(:last-child) {
+        margin-bottom: 12px;
+    }
+
+}
+
+@media screen and (max-width: 768px) {
+
+    .products-card {
+        grid-template-columns: 1fr;
+    }
+    
 }

@@ -121,6 +121,16 @@
 
 @media screen and (max-width: 1024px) {
 
+    .hero__title-wrap {
+        position: relative;
+        height: 100%;
+    }
+    
+    .hero__title {
+        position: relative;
+        width: 100%;
+    }
+
     .hero__layout {
         flex-direction: column;
         gap: 32px;
@@ -134,7 +144,7 @@
         top: auto;
         left: auto;
 
-        width: min(248px, 70vw);
+        width: 50%;
         margin-inline: auto;
 
         transform: none;
@@ -190,4 +200,12 @@
         height: 44px;
     }
 
+}
+
+@media screen and (max-width: 768px) {
+
+    .hero__mark {
+        width: 100%;
+    }
+    
 }
