@@ -1,8 +1,22 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ru">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Стендовые испытания двигателя — NM Engineering</title>
+    <meta name="description" content="Как стендовые испытания после нагрузочных прогонов помогают оценить поведение двигателя, выявить ограничения и направления доработки.">
+    <link rel="canonical" href="https://nm-engineering.tech/single-post.html">
+    <meta property="og:title" content="Что показывают стендовые испытания двигателя — NM Engineering">
+    <meta property="og:description" content="Как испытания помогают оценивать поведение конструкции, выявлять ограничения и определять направления дальнейшей доработки.">
+    <meta property="og:image" content="https://nm-engineering.tech/assets/img/post-cover.png">
+    <meta property="og:url" content="https://nm-engineering.tech/single-post.html">
+    <meta property="og:type" content="article">
+    <meta property="og:locale" content="ru_RU">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Что показывают стендовые испытания двигателя — NM Engineering">
+    <meta name="twitter:description" content="Как испытания помогают оценивать поведение конструкции, выявлять ограничения и определять направления дальнейшей доработки.">
+    <meta name="twitter:image" content="https://nm-engineering.tech/assets/img/post-cover.png">
+    <link rel="preload" href="assets/fonts/MedeoSansVariable.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="https://cdn.prtner.ai/1.1.0/medeo.css">
     <link rel="stylesheet" href="assets/css/normalize.css">
     <link rel="stylesheet" href="assets/css/fonts.css">
@@ -17,12 +31,58 @@
     <link rel="stylesheet" href="assets/css/section/post-related.css">
     <link rel="stylesheet" href="assets/css/section/blog-list.css">
     <link rel="stylesheet" href="assets/css/section/contact.css">
-    <title>Что показывают стендовые испытания двигателя — NM Engineering</title>
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                    {
+                        "@type": "ListItem",
+                        "position": 1,
+                        "name": "Главная",
+                        "item": "https://nm-engineering.tech/"
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 2,
+                        "name": "Инженерный журнал",
+                        "item": "https://nm-engineering.tech/archive-post.html"
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 3,
+                        "name": "Стендовые испытания двигателя"
+                    }
+                ]
+            },
+            {
+                "@type": "Article",
+                "headline": "Что показывают стендовые испытания двигателя после серии нагрузочных прогонов",
+                "description": "Как испытания помогают оценивать поведение конструкции, выявлять ограничения и определять направления дальнейшей доработки.",
+                "image": "https://nm-engineering.tech/assets/img/post-cover.png",
+                "datePublished": "2026-11-01",
+                "author": {
+                    "@type": "Organization",
+                    "name": "NM Engineering"
+                },
+                "publisher": {
+                    "@type": "Organization",
+                    "name": "NM Engineering",
+                    "url": "https://nm-engineering.tech"
+                },
+                "mainEntityOfPage": "https://nm-engineering.tech/single-post.html"
+            }
+        ]
+    }
+    </script>
 </head>
 <body>
+    <a class="skip-link" href="#main">Перейти к основному содержанию</a>
     <!--header-->
     <header class="header">
-        <a href="index.html" class="header-logo">
+        <a href="index.html" class="header-logo" aria-label="NM Engineering — на главную">
             <svg width="125" height="36" viewBox="0 0 125 36" fill="none" xmlns="http://www.w3.org/2000/svg">
                 <path d="M103.115 3.15657L124.398 16.4367V29.6868H116.417L103.115 21.3988V29.6868H95.1337L81.8337 21.3988V29.6868H71.1921V3.15657L81.8337 3.15657L92.4733 9.79661V3.15657L103.115 3.15657Z" fill="#FF0000"/>
                 <path d="M68.5307 3.15652V29.6868H60.5495L47.2475 21.3987V29.6868H36.6079L36.6079 3.15652L47.2475 3.15652L57.8891 9.79657V3.15652L68.5307 3.15652Z" fill="#FF0000"/>
@@ -52,7 +112,7 @@
                 </defs>
             </svg>
         </a>
-        <nav class="header-nav">
+        <nav class="header-nav" aria-label="Основная навигация">
             <a href="index.html#products" class="label header-nav__link">
                 Продукция
             </a>
@@ -62,7 +122,7 @@
             <a href="index.html#projects" class="label header-nav__link">
                 Проекты
             </a>
-            <a href="index.html#team" class="label header-nav__link">
+            <a href="about.html" class="label header-nav__link">
                 О компании
             </a>
             <a href="archive-post.html" class="label header-nav__link header-nav__link--current" aria-current="page">
@@ -77,12 +137,12 @@
                 Обсудить задачу
             </a>
         </div>
-        <button class="button header-burger__btn" type="button" aria-expanded="false" aria-controls="header-menu">
+        <button class="button header-burger__btn" type="button" aria-expanded="false" aria-controls="header-menu" aria-label="Открыть меню">
             Меню
         </button>
     </header>
 
-    <nav class="header-menu" id="header-menu">
+    <nav class="header-menu" id="header-menu" aria-label="Мобильное меню">
         <a class="heading-h4 header-menu__link" href="index.html#products">
             Продукция
         </a>
@@ -92,7 +152,7 @@
         <a class="heading-h4 header-menu__link" href="index.html#projects">
             Проекты
         </a>
-        <a class="heading-h4 header-menu__link" href="index.html#team">
+        <a class="heading-h4 header-menu__link" href="about.html">
             О компании
         </a>
         <a class="heading-h4 header-menu__link" href="archive-post.html">
@@ -143,10 +203,11 @@
         </div>
     </nav>
 
+    <main id="main">
     <!--post header section-->
     <section class="frame post-header">
         <div class="frame__inner post-header__inner">
-            <nav class="label post-header__breadcrumbs" aria-label="Хлебные крошки">
+            <nav class="label post-header__breadcrumbs" aria-label="Breadcrumb">
                 <a href="index.html">
                     Главная
                 </a>
@@ -178,7 +239,7 @@
             </div>
             <figure class="post-header__figure">
                 <div class="media post-header__cover">
-                    <img src="assets/img/post-cover.png" alt="Стендовые испытания двигателя">
+                    <img src="assets/img/post-cover.png" alt="Стендовые испытания двигателя" width="1232" height="492" fetchpriority="high" decoding="async">
                     <span class="corner corner--tl"></span>
                     <span class="corner corner--br"></span>
                 </div>
@@ -456,32 +517,36 @@
                     Технический запрос // NM Engineering
                 </h3>
                 <div class="contact__fields">
-                    <input class="label contact__field" type="text" name="name" placeholder="01 // Имя и название компании">
-                    <input class="label contact__field" type="text" name="contact" placeholder="02 // Телефон, email или telegram для связи">
-                    <select class="label contact__field contact__select" name="area">
+                    <label class="sr-only" for="post-contact-name">Имя и название компании</label>
+                    <input class="label contact__field" id="post-contact-name" type="text" name="name" autocomplete="name" placeholder="01 // Имя и название компании" required>
+                    <label class="sr-only" for="post-contact-reach">Телефон, email или Telegram для связи</label>
+                    <input class="label contact__field" id="post-contact-reach" type="text" name="contact" autocomplete="email" placeholder="02 // Телефон, email или telegram для связи" required>
+                    <label class="sr-only" for="post-contact-area">Направление</label>
+                    <select class="label contact__field contact__select" id="post-contact-area" name="area" required>
                         <option value="">
                             03 // Выберите направление
                         </option>
-                        <option>
+                        <option value="automotive">
                             NM Automotive
                         </option>
-                        <option>
+                        <option value="marine">
                             NM Marine
                         </option>
-                        <option>
+                        <option value="aviation">
                             NM Aviation
                         </option>
-                        <option>
+                        <option value="industrial">
                             NM Industrial
                         </option>
-                        <option>
+                        <option value="components">
                             NM Components
                         </option>
                     </select>
-                    <textarea class="label contact__area" name="task" placeholder="04 // Описание технической задачи"></textarea>
+                    <label class="sr-only" for="post-contact-task">Описание технической задачи</label>
+                    <textarea class="label contact__area" id="post-contact-task" name="task" placeholder="04 // Описание технической задачи" required></textarea>
                 </div>
-                <label class="label contact__consent">
-                    <input type="checkbox" name="consent" required>
+                <label class="label contact__consent" for="post-contact-consent">
+                    <input id="post-contact-consent" type="checkbox" name="consent" required>
                     Отправляя запрос, вы соглашаетесь на обработку персональных данных.
                 </label>
                 <button class="btn button btn--primary btn--block" type="submit">
@@ -491,13 +556,15 @@
         </div>
     </section>
 
+    </main>
+
     <div class="spacer"></div>
 
     <!--footer-->
     <footer class="frame footer">
         <div class="frame__inner footer-main">
             <div class="footer-brand">
-                <a class="footer-logo" href="index.html">
+                <a class="footer-logo" href="index.html" aria-label="NM Engineering — на главную">
                     <img src="assets/img/footer-symbol.svg" alt="" width="33" height="33">
                     <img src="assets/img/footer-wordmark.svg" alt="NM Engineering" width="88" height="28">
                 </a>
@@ -521,7 +588,7 @@
                 <a class="heading-h3 footer-nav__link" href="index.html#projects">
                     Проекты
                 </a>
-                <a class="heading-h3 footer-nav__link" href="index.html#team">
+                <a class="heading-h3 footer-nav__link" href="about.html">
                     О компании
                 </a>
                 <a class="heading-h3 footer-nav__link" href="archive-post.html">
@@ -583,9 +650,9 @@
             </div>
         </div>
     </footer>
-    <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"></script>
-    <script src="assets/js/smooth-scroll.js"></script>
-    <script src="assets/js/header.js"></script>
-    <script src="assets/js/post-contents.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js" defer></script>
+    <script src="assets/js/smooth-scroll.js" defer></script>
+    <script src="assets/js/header.js" defer></script>
+    <script src="assets/js/post-contents.js" defer></script>
 </body>
 </html>

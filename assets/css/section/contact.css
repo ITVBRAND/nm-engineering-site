@@ -80,7 +80,6 @@
     border: none;
     border-bottom: 1px solid var(--clr-text-muted);
     border-radius: 0;
-    outline: none;
 }
 
 .contact__field::placeholder,
@@ -88,7 +87,7 @@
     color: var(--clr-text-secondary);
 }
 
-.contact__field:focus {
+.contact__field:focus-visible {
     border-bottom: 1px solid var(--clr-brand-red);
 }
 
@@ -97,7 +96,7 @@
     resize: vertical;
 }
 
-.contact__area:focus {
+.contact__area:focus-visible {
     border-bottom: 1px solid var(--clr-brand-red);
 }
 

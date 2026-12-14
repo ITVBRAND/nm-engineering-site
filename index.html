@@ -1,8 +1,22 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ru">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NM Engineering — двигатели и силовые агрегаты</title>
+    <meta name="description" content="Разработка и производство двигателей, силовых агрегатов и компонентов для авто, судов, авиации и промышленности. НИОКР, испытания, производство.">
+    <link rel="canonical" href="https://nm-engineering.tech/">
+    <meta property="og:title" content="NM Engineering — двигатели и силовые агрегаты">
+    <meta property="og:description" content="Разработка и производство двигателей, силовых агрегатов и компонентов для транспортных и промышленных задач.">
+    <meta property="og:image" content="https://nm-engineering.tech/assets/img/about-hero.png">
+    <meta property="og:url" content="https://nm-engineering.tech/">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="ru_RU">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="NM Engineering — двигатели и силовые агрегаты">
+    <meta name="twitter:description" content="Разработка и производство двигателей, силовых агрегатов и компонентов для транспортных и промышленных задач.">
+    <meta name="twitter:image" content="https://nm-engineering.tech/assets/img/about-hero.png">
+    <link rel="preload" href="assets/fonts/MedeoSansVariable.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="https://cdn.prtner.ai/1.1.0/medeo.css">
     <link rel="stylesheet" href="assets/css/normalize.css">
     <link rel="stylesheet" href="assets/css/fonts.css">
@@ -23,12 +37,37 @@
     <link rel="stylesheet" href="assets/css/section/team.css">
     <link rel="stylesheet" href="assets/css/section/journal.css">
     <link rel="stylesheet" href="assets/css/section/contact.css">
-    <title>NM Engineering</title>
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "Organization",
+                "name": "NM Engineering",
+                "url": "https://nm-engineering.tech",
+                "email": "info@nm-engineering.tech",
+                "telephone": "+7-999-999-99-99",
+                "address": {
+                    "@type": "PostalAddress",
+                    "addressLocality": "Москва",
+                    "streetAddress": "ул. Московская, 132",
+                    "addressCountry": "RU"
+                }
+            },
+            {
+                "@type": "WebSite",
+                "name": "NM Engineering",
+                "url": "https://nm-engineering.tech"
+            }
+        ]
+    }
+    </script>
 </head>
 <body>
+    <a class="skip-link" href="#main">Перейти к основному содержанию</a>
     <!--header-->
     <header class="header">
-        <a href="/" class="header-logo">
+        <a href="index.html" class="header-logo" aria-label="NM Engineering — на главную">
             <svg width="125" height="36" viewBox="0 0 125 36" fill="none" xmlns="http://www.w3.org/2000/svg">
                 <path d="M103.115 3.15657L124.398 16.4367V29.6868H116.417L103.115 21.3988V29.6868H95.1337L81.8337 21.3988V29.6868H71.1921V3.15657L81.8337 3.15657L92.4733 9.79661V3.15657L103.115 3.15657Z" fill="#FF0000"/>
                 <path d="M68.5307 3.15652V29.6868H60.5495L47.2475 21.3987V29.6868H36.6079L36.6079 3.15652L47.2475 3.15652L57.8891 9.79657V3.15652L68.5307 3.15652Z" fill="#FF0000"/>
@@ -58,7 +97,7 @@
                 </defs>
             </svg>
         </a>
-        <nav class="header-nav">
+        <nav class="header-nav" aria-label="Основная навигация">
             <a href="#products" class="label header-nav__link">
                 Продукция
             </a>
@@ -68,7 +107,7 @@
             <a href="#projects" class="label header-nav__link">
                 Проекты
             </a>
-            <a href="#team" class="label header-nav__link">
+            <a href="about.html" class="label header-nav__link">
                 О компании
             </a>
             <a href="#journal" class="label header-nav__link">
@@ -83,12 +122,12 @@
                 Обсудить задачу
             </a>
         </div>
-        <button class="button header-burger__btn" type="button" aria-expanded="false" aria-controls="header-menu">
+        <button class="button header-burger__btn" type="button" aria-expanded="false" aria-controls="header-menu" aria-label="Открыть меню">
             Меню
         </button>
     </header>
 
-    <nav class="header-menu" id="header-menu">
+    <nav class="header-menu" id="header-menu" aria-label="Мобильное меню">
         <a class="heading-h4 header-menu__link" href="#products">
             Продукция
         </a>
@@ -98,7 +137,7 @@
         <a class="heading-h4 header-menu__link" href="#projects">
             Проекты
         </a>
-        <a class="heading-h4 header-menu__link" href="#team">
+        <a class="heading-h4 header-menu__link" href="about.html">
             О компании
         </a>
         <a class="heading-h4 header-menu__link" href="#journal">
@@ -137,29 +176,30 @@
             </div>
             <div class="header-menu__socials">
                 <a class="header-menu__social" href="#" aria-label="Telegram">
-                    <img src="assets/img/social-telegram.svg" alt="">
+                    <img src="assets/img/social-telegram.svg" alt="" width="24" height="24" decoding="async" aria-hidden="true">
                 </a>
                 <a class="header-menu__social" href="#" aria-label="VK">
-                    <img src="assets/img/social-vk.svg" alt="">
+                    <img src="assets/img/social-vk.svg" alt="" width="24" height="24" decoding="async" aria-hidden="true">
                 </a>
                 <a class="header-menu__social" href="#" aria-label="WhatsApp">
-                    <img src="assets/img/social-whatsapp.svg" alt="">
+                    <img src="assets/img/social-whatsapp.svg" alt="" width="24" height="24" decoding="async" aria-hidden="true">
                 </a>
             </div>
         </div>
     </nav>
 
+    <main id="main">
     <!--wordmark section-->
     <section class="frame wordmark">
         <div class="frame__inner wordmark__inner">
-            <img class="wordmark__art" src="assets/img/wordmark.svg" alt="NM Engineering">
+            <img class="wordmark__art" src="assets/img/wordmark.svg" alt="" width="1252" height="83" decoding="async" aria-hidden="true">
         </div>
     </section>
 
     <!--hero section-->
     <section class="frame hero">
         <div class="hero__layout">
-            <img class="hero__mark" src="assets/img/hero-mark.svg" alt="">
+            <img class="hero__mark" src="assets/img/hero-mark.svg" alt="" width="495" height="495" decoding="async" aria-hidden="true">
             <div class="hero__intro">
                 <div class="hero__copy">
                     <div class="hero__title-wrap">
@@ -198,8 +238,8 @@
                     </div>
                 </div>
                 <div class="media hero__preview">
-                    <img src="assets/img/hero-engine.png" alt="Силовой агрегат">
-                    <img class="hero__play" src="assets/img/play.svg" alt="">
+                    <img src="assets/img/about-hero.png" alt="Силовой агрегат на производственной площадке" width="1232" height="420" fetchpriority="high" decoding="async">
+                    <img class="hero__play" src="assets/img/play.svg" alt="" width="48" height="48" decoding="async" aria-hidden="true">
                 </div>
             </div>
         </div>
@@ -271,7 +311,7 @@
                     <a class="btn button btn--primary btn--block" href="#contact">Обсудить автомобильный двигатель</a>
                 </div>
                 <div class="media products-card__media">
-                    <img src="assets/img/p1.webp" alt="Автомобильный двигатель">
+                    <img src="assets/img/p1.webp" alt="Автомобильный двигатель" width="1530" height="1464" loading="lazy" decoding="async">
                     <span class="corner corner--tl"></span>
                     <span class="corner corner--br"></span>
                 </div>
@@ -289,7 +329,7 @@
                     <a class="btn button btn--primary btn--block" href="#contact">Обсудить судовой двигатель</a>
                 </div>
                 <div class="media products-card__media">
-                    <img src="assets/img/p2.webp" alt="Судовой двигатель">
+                    <img src="assets/img/p2.webp" alt="Судовой двигатель" width="1530" height="1464" loading="lazy" decoding="async">
                     <span class="corner corner--tl"></span>
                     <span class="corner corner--br"></span>
                 </div>
@@ -307,7 +347,7 @@
                     <a class="btn button btn--primary btn--block" href="#contact">Обсудить силовое решение</a>
                 </div>
                 <div class="media products-card__media">
-                    <img src="assets/img/p3.webp" alt="Авиационный двигатель">
+                    <img src="assets/img/p3.webp" alt="Авиационный двигатель" width="1530" height="1464" loading="lazy" decoding="async">
                     <span class="corner corner--tl"></span>
                     <span class="corner corner--br"></span>
                 </div>
@@ -325,7 +365,7 @@
                     <a class="btn button btn--primary btn--block" href="#contact">Обсудить применение</a>
                 </div>
                 <div class="media products-card__media">
-                    <img src="assets/img/p4.webp" alt="Промышленный двигатель">
+                    <img src="assets/img/p4.webp" alt="Промышленный двигатель" width="1530" height="1464" loading="lazy" decoding="async">
                     <span class="corner corner--tl"></span>
                     <span class="corner corner--br"></span>
                 </div>
@@ -343,7 +383,7 @@
                     <a class="btn button btn--primary btn--block" href="#contact">Обсудить компоненты</a>
                 </div>
                 <div class="media products-card__media">
-                    <img src="assets/img/p5.webp" alt="Компоненты двигателя">
+                    <img src="assets/img/p5.webp" alt="Компоненты двигателя" width="1530" height="1464" loading="lazy" decoding="async">
                     <span class="corner corner--tl"></span>
                     <span class="corner corner--br"></span>
                 </div>
@@ -374,7 +414,7 @@
             <div class="components__grid">
                 <article class="components-card">
                     <div class="media components-card__media">
-                        <img src="assets/img/t1.svg" alt="">
+                        <img src="assets/img/t1.svg" alt="" width="120" height="120" loading="lazy" decoding="async" aria-hidden="true">
                     </div>
                     <div class="components-card__article">
                         <h3 class="heading-h4 components-card__title">Головки и блоки<br>цилиндров</h3>
@@ -383,7 +423,7 @@
                 </article>
                 <article class="components-card">
                     <div class="media components-card__media">
-                        <img src="assets/img/t2.svg" alt="">
+                        <img src="assets/img/t2.svg" alt="" width="120" height="120" loading="lazy" decoding="async" aria-hidden="true">
                     </div>
                     <div class="components-card__article">
                         <h3 class="heading-h4 components-card__title">Коленчатые<br>валы</h3>
@@ -392,7 +432,7 @@
                 </article>
                 <article class="components-card">
                     <div class="media components-card__media components-card__media--crop">
-                        <img src="assets/img/t3.svg" alt="">
+                        <img src="assets/img/t3.svg" alt="" width="120" height="120" loading="lazy" decoding="async" aria-hidden="true">
                     </div>
                     <div class="components-card__article">
                         <h3 class="heading-h4 components-card__title">Распределительные<br>валы</h3>
@@ -401,7 +441,7 @@
                 </article>
                 <article class="components-card">
                     <div class="media components-card__media components-card__media--crop">
-                        <img src="assets/img/t4.svg" alt="">
+                        <img src="assets/img/t4.svg" alt="" width="120" height="120" loading="lazy" decoding="async" aria-hidden="true">
                     </div>
                     <div class="components-card__article">
                         <h3 class="heading-h4 components-card__title">Комплекты<br>модернизации</h3>
@@ -429,7 +469,7 @@
                     </div>
                 </div>
                 <div class="process__board">
-                    <div class="process__scroll" data-process-scroll tabindex="0">
+                    <div class="process__scroll" data-process-scroll tabindex="0" aria-label="Этапы разработки">
                         <article class="process__panel is-active">
                             <div class="process__step is-active">
                                 <span class="label process__index">//1</span>
@@ -505,7 +545,7 @@
                 <article class="services-card">
                     <div class="services-card__wrap">
                         <div class="media services-card__media">
-                            <img src="assets/img/s1.svg" alt="">
+                            <img src="assets/img/s1.svg" alt="" width="120" height="120" loading="lazy" decoding="async" aria-hidden="true">
                         </div>
                     </div>
                     <div class="services-card__article">
@@ -516,7 +556,7 @@
                 <article class="services-card">
                     <div class="services-card__wrap">
                         <div class="media services-card__media">
-                            <img src="assets/img/s2.svg" alt="">
+                            <img src="assets/img/s2.svg" alt="" width="120" height="120" loading="lazy" decoding="async" aria-hidden="true">
                         </div>
                     </div>
                     <div class="services-card__article">
@@ -527,7 +567,7 @@
                 <article class="services-card">
                     <div class="services-card__wrap">
                         <div class="media services-card__media">
-                            <img src="assets/img/s3.svg" alt="">
+                            <img src="assets/img/s3.svg" alt="" width="120" height="120" loading="lazy" decoding="async" aria-hidden="true">
                         </div>
                     </div>
                     <div class="services-card__article">
@@ -538,7 +578,7 @@
                 <article class="services-card">
                     <div class="services-card__wrap">
                         <div class="media services-card__media">
-                            <img src="assets/img/s4.svg" alt="">
+                            <img src="assets/img/s4.svg" alt="" width="120" height="120" loading="lazy" decoding="async" aria-hidden="true">
                         </div>
                     </div>
                     <div class="services-card__article">
@@ -571,7 +611,7 @@
             <div class="projects__row">
                 <article class="projects-card">
                     <div class="media projects-card__media">
-                        <img src="assets/img/pr1.webp" alt="">
+                        <img src="assets/img/pr1.webp" alt="Исследование и доработка двигателей GM V8" width="1214" height="680" loading="lazy" decoding="async">
                         <span class="corner corner--tl"></span>
                         <span class="corner corner--br"></span>
                     </div>
@@ -586,7 +626,7 @@
                 </article>
                 <article class="projects-card">
                     <div class="media projects-card__media">
-                        <img src="assets/img/pr2.webp" alt="">
+                        <img src="assets/img/pr2.webp" alt="Двигатели ЗИЛ" width="1214" height="680" loading="lazy" decoding="async">
                         <span class="corner corner--tl"></span>
                         <span class="corner corner--br"></span>
                     </div>
@@ -603,7 +643,7 @@
             <div class="projects__row projects__row--flip">
                 <article class="projects-card">
                     <div class="media projects-card__media">
-                        <img src="assets/img/pr3.webp" alt="">
+                        <img src="assets/img/pr3.webp" alt="Секвентальное переключение передач" width="1214" height="680" loading="lazy" decoding="async">
                         <span class="corner corner--tl"></span>
                         <span class="corner corner--br"></span>
                     </div>
@@ -618,7 +658,7 @@
                 </article>
                 <article class="projects-card">
                     <div class="media projects-card__media">
-                        <img src="assets/img/pr4.webp" alt="">
+                        <img src="assets/img/pr4.webp" alt="Экспериментальная конфигурация двигателя ЗМЗ-513" width="1214" height="680" loading="lazy" decoding="async">
                         <span class="corner corner--tl"></span>
                         <span class="corner corner--br"></span>
                     </div>
@@ -635,7 +675,7 @@
             <div class="projects__row">
                 <article class="projects-card">
                     <div class="media projects-card__media">
-                        <img src="assets/img/pr5.webp" alt="">
+                        <img src="assets/img/pr5.webp" alt="Стендовые испытания двигателя GM LS" width="1214" height="680" loading="lazy" decoding="async">
                         <span class="corner corner--tl"></span>
                         <span class="corner corner--br"></span>
                     </div>
@@ -650,7 +690,7 @@
                 </article>
                 <article class="projects-card">
                     <div class="media projects-card__media">
-                        <img src="assets/img/pr6.webp" alt="">
+                        <img src="assets/img/pr6.webp" alt="Коробки передач с кулачковым зацеплением" width="1214" height="680" loading="lazy" decoding="async">
                         <span class="corner corner--tl"></span>
                         <span class="corner corner--br"></span>
                     </div>
@@ -685,24 +725,30 @@
             <div class="production__grid">
                 <article class="production-card">
                     <div class="production-card__icon">
-                        <img src="assets/img/a1.webp" alt="">
+                        <img src="assets/img/a1.webp" alt="" width="231" height="231" loading="lazy" decoding="async" aria-hidden="true">
                     </div>
-                    <h3 class="heading-h3 production-card__title">Конструкции и механические узлы</h3>
-                    <p class="body production-card__text">Исследование конструкции, геометрии и взаимодействия механических узлов.</p>
+                    <h3 class="heading-h3 production-card__title">Конструкции и<br>механические узлы</h3>
+                    <p class="body production-card__text">
+                        Исследование конструкции, геометрии и взаимодействия механических узлов.
+                    </p>
                 </article>
                 <article class="production-card">
                     <div class="production-card__icon">
-                        <img src="assets/img/a2.webp" alt="">
+                        <img src="assets/img/a2.webp" alt="" width="232" height="231" loading="lazy" decoding="async" aria-hidden="true">
                     </div>
-                    <h3 class="heading-h3 production-card__title">Сборка опытных образцов</h3>
-                    <p class="body production-card__text">Сборка изделия и проверка того, как узлы работают вместе в реальной конструкции.</p>
+                    <h3 class="heading-h3 production-card__title">Сборка опытных<br>образцов</h3>
+                    <p class="body production-card__text">
+                        Практическая сборка и проверка работоспособности опытной конструкции.    
+                    </p>
                 </article>
                 <article class="production-card">
                     <div class="production-card__icon">
-                        <img src="assets/img/a3.webp" alt="">
+                        <img src="assets/img/a3.webp" alt="" width="231" height="231" loading="lazy" decoding="async" aria-hidden="true">
                     </div>
-                    <h3 class="heading-h3 production-card__title">Испытания и измерения</h3>
-                    <p class="body production-card__text">Стендовые прогоны, измерения характеристик и анализ ограничений конструкции.</p>
+                    <h3 class="heading-h3 production-card__title">Испытания<br>и измерения</h3>
+                    <p class="body production-card__text">
+                        Анализ поведения агрегата под нагрузкой и результатов измерений.    
+                    </p>
                 </article>
             </div>
         </div>
@@ -727,34 +773,34 @@
             </div>
             <div class="team__grid">
                 <article class="team-card">
-                    <div class="team-card__photo"><img src="assets/img/team1.webp" alt=""></div>
+                    <div class="team-card__photo"><img src="assets/img/team1.webp" alt="Александр, основатель" width="400" height="400" loading="lazy" decoding="async"></div>
                     <h3 class="heading-h4 team-card__name">Александр</h3>
                     <p class="body team-card__role">Основатель</p>
                 </article>
                 <article class="team-card">
-                    <div class="team-card__photo"><img src="assets/img/team2.webp" alt=""></div>
-                    <h3 class="heading-h4 team-card__name">Главный инженер</h3>
-                    <p class="body team-card__role">Конструкция</p>
+                    <div class="team-card__photo"><img src="assets/img/team2.webp" alt="Дмитрий, главный инженер" width="400" height="400" loading="lazy" decoding="async"></div>
+                    <h3 class="heading-h4 team-card__name">Дмитрий</h3>
+                    <p class="body team-card__role">Главный инженер</p>
                 </article>
                 <article class="team-card">
-                    <div class="team-card__photo"><img src="assets/img/team3.webp" alt=""></div>
-                    <h3 class="heading-h4 team-card__name">Инженер-испытатель</h3>
-                    <p class="body team-card__role">Стендовые испытания</p>
+                    <div class="team-card__photo"><img src="assets/img/team3.webp" alt="Михаил, инженер-испытатель" width="400" height="400" loading="lazy" decoding="async"></div>
+                    <h3 class="heading-h4 team-card__name">Михаил</h3>
+                    <p class="body team-card__role">Инженер-испытатель</p>
                 </article>
                 <article class="team-card">
-                    <div class="team-card__photo"><img src="assets/img/team4.webp" alt=""></div>
-                    <h3 class="heading-h4 team-card__name">Инженер-конструктор</h3>
-                    <p class="body team-card__role">Адаптация узлов</p>
+                    <div class="team-card__photo"><img src="assets/img/team4.webp" alt="Андрей, инженер-конструктор" width="400" height="400" loading="lazy" decoding="async"></div>
+                    <h3 class="heading-h4 team-card__name">Андрей</h3>
+                    <p class="body team-card__role">Инженер-конструктор</p>
                 </article>
                 <article class="team-card">
-                    <div class="team-card__photo"><img src="assets/img/team5.webp" alt=""></div>
-                    <h3 class="heading-h4 team-card__name">Инженер по двигателям</h3>
-                    <p class="body team-card__role">Силовые агрегаты</p>
+                    <div class="team-card__photo"><img src="assets/img/team5.webp" alt="Сергей, инженер по ДВС" width="400" height="400" loading="lazy" decoding="async"></div>
+                    <h3 class="heading-h4 team-card__name">Сергей</h3>
+                    <p class="body team-card__role">Инженер по ДВС</p>
                 </article>
                 <article class="team-card">
-                    <div class="team-card__photo"><img src="assets/img/team6.webp" alt=""></div>
-                    <h3 class="heading-h4 team-card__name">Инженер-технолог</h3>
-                    <p class="body team-card__role">Изготовление</p>
+                    <div class="team-card__photo"><img src="assets/img/team6.webp" alt="Павел, инженер-технолог" width="400" height="400" loading="lazy" decoding="async"></div>
+                    <h3 class="heading-h4 team-card__name">Павел</h3>
+                    <p class="body team-card__role">Инженер-технолог</p>
                 </article>
             </div>
             <div class="team-approach">
@@ -773,7 +819,7 @@
                     <p class="body team-approach__note">В основе подхода — измерения, экспериментальная работа и понимание того, как механизм ведёт себя в реальных условиях эксплуатации.</p>
                 </div>
             </div>
-            <a class="btn button btn--primary section-cta" href="#team">О компании</a>
+            <a class="btn button btn--primary section-cta" href="about.html">О компании</a>
         </div>
     </section>
 
@@ -797,33 +843,33 @@
             <div class="journal__grid">
                 <a class="journal-card" href="single-post.html">
                     <div class="media journal-card__media">
-                        <img src="assets/img/a3.png" alt="">
+                        <img src="assets/img/post-cover.png" alt="Стендовые испытания двигателя" width="1232" height="492" loading="lazy" decoding="async">
                         <span class="corner corner--tl"></span>
                         <span class="corner corner--br"></span>
                     </div>
-                    <p class="label journal-card__meta"><span>Разбор 01</span><span>//</span><span class="journal-card__date">01.11.2026</span></p>
+                    <p class="label journal-card__meta"><span>Разбор 01</span><span>//</span><time class="journal-card__date" datetime="2026-11-01">01.11.2026</time></p>
                     <h3 class="heading-h3 journal-card__title">Что показывают стендовые испытания двигателя после серии нагрузочных прогонов</h3>
                     <p class="body journal-card__text">Как испытания помогают оценивать поведение конструкции, выявлять ограничения и определять направления дальнейшей доработки.</p>
                     <span class="label journal-card__more">[ Читать материал ]</span>
                 </a>
                 <a class="journal-card" href="single-post.html">
                     <div class="media journal-card__media">
-                        <img src="assets/img/a1.png" alt="">
+                        <img src="assets/img/pr1.webp" alt="Экспериментальный V8" width="1214" height="680" loading="lazy" decoding="async">
                         <span class="corner corner--tl"></span>
                         <span class="corner corner--br"></span>
                     </div>
-                    <p class="label journal-card__meta"><span>Разбор 02</span><span>//</span><span class="journal-card__date">01.11.2026</span></p>
+                    <p class="label journal-card__meta"><span>Разбор 02</span><span>//</span><time class="journal-card__date" datetime="2026-11-01">01.11.2026</time></p>
                     <h3 class="heading-h3 journal-card__title">Экспериментальный V8: как собирается конфигурация под задачу</h3>
                     <p class="body journal-card__text">Какие решения проверяются на опытном агрегате до того, как конфигурация фиксируется для повторного изготовления.</p>
                     <span class="label journal-card__more">[ Читать материал ]</span>
                 </a>
                 <a class="journal-card" href="single-post.html">
                     <div class="media journal-card__media">
-                        <img src="assets/img/a2.png" alt="">
+                        <img src="assets/img/pr3.webp" alt="Разработка коробки передач" width="1214" height="680" loading="lazy" decoding="async">
                         <span class="corner corner--tl"></span>
                         <span class="corner corner--br"></span>
                     </div>
-                    <p class="label journal-card__meta"><span>Разбор 03</span><span>//</span><span class="journal-card__date">01.11.2026</span></p>
+                    <p class="label journal-card__meta"><span>Разбор 03</span><span>//</span><time class="journal-card__date" datetime="2026-11-01">01.11.2026</time></p>
                     <h3 class="heading-h3 journal-card__title">Разработка коробки передач: от схемы зацепления до сборки</h3>
                     <p class="body journal-card__text">Как механическая трансмиссия проходит путь от кинематической схемы до проверяемого узла.</p>
                     <span class="label journal-card__more">[ Читать материал ]</span>
@@ -860,26 +906,32 @@
             <form class="contact__form" action="#" method="post">
                 <h3 class="heading-h3 contact__heading">Технический запрос // NM Engineering</h3>
                 <div class="contact__fields">
-                    <input class="label contact__field" type="text" name="name" placeholder="01 // Имя и название компании">
-                    <input class="label contact__field" type="text" name="contact" placeholder="02 // Телефон, email или telegram для связи">
-                    <select class="label contact__field contact__select" name="area">
+                    <label class="sr-only" for="contact-name">Имя и название компании</label>
+                    <input class="label contact__field" id="contact-name" type="text" name="name" autocomplete="name" placeholder="01 // Имя и название компании" required>
+                    <label class="sr-only" for="contact-reach">Телефон, email или Telegram для связи</label>
+                    <input class="label contact__field" id="contact-reach" type="text" name="contact" autocomplete="email" placeholder="02 // Телефон, email или telegram для связи" required>
+                    <label class="sr-only" for="contact-area">Направление</label>
+                    <select class="label contact__field contact__select" id="contact-area" name="area" required>
                         <option value="">03 // Выберите направление</option>
-                        <option>NM Automotive</option>
-                        <option>NM Marine</option>
-                        <option>NM Aviation</option>
-                        <option>NM Industrial</option>
-                        <option>NM Components</option>
+                        <option value="automotive">NM Automotive</option>
+                        <option value="marine">NM Marine</option>
+                        <option value="aviation">NM Aviation</option>
+                        <option value="industrial">NM Industrial</option>
+                        <option value="components">NM Components</option>
                     </select>
-                    <textarea class="label contact__area" name="task" placeholder="04 // Описание технической задачи"></textarea>
+                    <label class="sr-only" for="contact-task">Описание технической задачи</label>
+                    <textarea class="label contact__area" id="contact-task" name="task" placeholder="04 // Описание технической задачи" required></textarea>
                 </div>
-                <label class="label contact__consent">
-                    <input type="checkbox" name="consent" required>
+                <label class="label contact__consent" for="contact-consent">
+                    <input id="contact-consent" type="checkbox" name="consent" required>
                     Отправляя запрос, вы соглашаетесь на обработку персональных данных.
                 </label>
                 <button class="btn button btn--primary btn--block" type="submit">Отправить запрос</button>
             </form>
         </div>
     </section>
+
+    </main>
 
     <div class="spacer frame">
         <div class="spacer__inner frame__inner"></div>
@@ -889,7 +941,7 @@
     <footer class="frame footer">
         <div class="frame__inner footer-main">
             <div class="footer-brand">
-                <a class="footer-logo" href="/">
+                <a class="footer-logo" href="index.html" aria-label="NM Engineering — на главную">
                     <img src="assets/img/footer-symbol.svg" alt="" width="33" height="33">
                     <img src="assets/img/footer-wordmark.svg" alt="NM Engineering" width="88" height="28">
                 </a>
@@ -901,8 +953,8 @@
                 <a class="heading-h3 footer-nav__link" href="#components">Компоненты</a>
                 <a class="heading-h3 footer-nav__link" href="#rnd">НИОКР</a>
                 <a class="heading-h3 footer-nav__link" href="#projects">Проекты</a>
-                <a class="heading-h3 footer-nav__link" href="#team">О компании</a>
-                <a class="heading-h3 footer-nav__link" href="#journal">Инженерный журнал</a>
+                <a class="heading-h3 footer-nav__link" href="about.html">О компании</a>
+                <a class="heading-h3 footer-nav__link" href="archive-post.html">Инженерный журнал</a>
             </nav>
             <div class="footer-contacts">
                 <div class="footer-contacts__group">
@@ -920,9 +972,9 @@
                     </div>
                 </div>
                 <div class="footer-socials">
-                    <a class="footer-socials__link" href="#" aria-label="Telegram"><img src="assets/img/social-telegram.svg" alt=""></a>
-                    <a class="footer-socials__link" href="#" aria-label="VK"><img src="assets/img/social-vk.svg" alt=""></a>
-                    <a class="footer-socials__link" href="#" aria-label="WhatsApp"><img src="assets/img/social-whatsapp.svg" alt=""></a>
+                    <a class="footer-socials__link" href="#" aria-label="Telegram"><img src="assets/img/social-telegram.svg" alt="" width="24" height="24" decoding="async" aria-hidden="true"></a>
+                    <a class="footer-socials__link" href="#" aria-label="VK"><img src="assets/img/social-vk.svg" alt="" width="24" height="24" decoding="async" aria-hidden="true"></a>
+                    <a class="footer-socials__link" href="#" aria-label="WhatsApp"><img src="assets/img/social-whatsapp.svg" alt="" width="24" height="24" decoding="async" aria-hidden="true"></a>
                 </div>
             </div>
         </div>
@@ -930,17 +982,18 @@
             <div class="frame__inner footer-legal__inner">
                 <p class="label footer-legal__copy">© NM Engineering 2026</p>
                 <a class="label footer-legal__agency" href="#">
-                    <img src="assets/img/agency.svg" alt="">
+                    <img src="assets/img/agency.svg" alt="" width="120" height="16" decoding="async" aria-hidden="true">
                     Сайт разработан агентством «V-Brand»
                 </a>
                 <a class="label footer-legal__policy" href="#">Политика обработки персональных данных</a>
             </div>
         </div>
     </footer>
-    <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"></script>
-    <script src="assets/js/smooth-scroll.js"></script>
-    <script src="assets/js/header.js"></script>
-    <script src="assets/js/process.js"></script>
-    <script src="assets/js/products-scroll.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js" defer></script>
+    <script src="assets/js/smooth-scroll.js" defer></script>
+    <script src="assets/js/header.js" defer></script>
+    <script src="assets/js/process.js" defer></script>
+    <script src="assets/js/products-scroll.js" defer></script>
+    <script src="assets/js/text-walker.js" defer></script>
 </body>
 </html>

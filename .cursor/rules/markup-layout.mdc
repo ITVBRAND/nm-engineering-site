@@ -17,7 +17,7 @@ alwaysApply: false
 
 ## HTML
 
-- Отступ **4 пробела**. `<!DOCTYPE html>`, `lang="en"`.
+- Отступ **4 пробела**. `<!DOCTYPE html>`, `lang="ru"` (контент на русском).
 - Секции помечать комментариями: `<!--header-->`, `<!--hero section-->` (строчные, без лишних слов).
 - Семантика: `header`, `nav`, кнопки через `button`, логотип — ссылка + **inline SVG** (не `<img>` для лого).
 - Имена блоков: префикс секции + дефис (`header-logo`, `header-btn`). Вложенные элементы навигации — **BEM**: `header-nav__link`, `header-burger__btn`.

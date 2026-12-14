@@ -144,4 +144,16 @@
         gap: 16px;
     }
 
+    .team-card {
+        gap: 0;
+    }
+
+    .team-card__photo {
+        margin-bottom: 12px;
+    }
+
+    .team-card__name {
+        margin-bottom: 4px;
+    }
+
 }

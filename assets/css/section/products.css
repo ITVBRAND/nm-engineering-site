@@ -131,6 +131,8 @@
 .products.is-enhanced .products__stage .products-card__copy .btn {
     opacity: var(--btn-opacity, 0);
 
+    transition-property: background-color, color, outline, outline-color;
+
     pointer-events: none;
 }
 

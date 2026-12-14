@@ -221,7 +221,7 @@ if (productsSection) {
             const isClickable = isTextActive && decryptProgress >= 0.85;
 
             card.style.setProperty("--media-opacity", String(revealOpacity));
-            card.style.setProperty("--btn-opacity", String(revealOpacity));
+            card.style.setProperty("--btn-opacity", isTextActive ? "1" : "0");
             card.style.zIndex = String(100 + Math.round(revealOpacity * 20) + (isTextActive ? 30 : 0) + index);
             card.classList.toggle("is-text-idle", !isTextActive);
             card.classList.toggle("is-interactive", isClickable);

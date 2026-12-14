@@ -1,8 +1,22 @@
 ﻿<!DOCTYPE html>
-<html lang="en">
+<html lang="ru">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>О компании — NM Engineering</title>
+    <meta name="description" content="NM Engineering: разработка, модернизация и испытания двигателей и силовых агрегатов. Команда, производство, партнёры и карьера.">
+    <link rel="canonical" href="https://nm-engineering.tech/about.html">
+    <meta property="og:title" content="О компании — NM Engineering">
+    <meta property="og:description" content="Инженерные решения для сложных технических задач: двигатели, НИОКР, производство и испытания.">
+    <meta property="og:image" content="https://nm-engineering.tech/assets/img/about-hero.png">
+    <meta property="og:url" content="https://nm-engineering.tech/about.html">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="ru_RU">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="О компании — NM Engineering">
+    <meta name="twitter:description" content="Инженерные решения для сложных технических задач: двигатели, НИОКР, производство и испытания.">
+    <meta name="twitter:image" content="https://nm-engineering.tech/assets/img/about-hero.png">
+    <link rel="preload" href="assets/fonts/MedeoSansVariable.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="https://cdn.prtner.ai/1.1.0/medeo.css">
     <link rel="stylesheet" href="assets/css/normalize.css">
     <link rel="stylesheet" href="assets/css/fonts.css">
@@ -20,12 +34,26 @@
     <link rel="stylesheet" href="assets/css/section/about-careers.css">
     <link rel="stylesheet" href="assets/css/section/about-requisites.css">
     <link rel="stylesheet" href="assets/css/section/contact.css">
-    <title>О компании — NM Engineering</title>
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "AboutPage",
+        "name": "О компании — NM Engineering",
+        "url": "https://nm-engineering.tech/about.html",
+        "description": "NM Engineering — разработка, модернизация и испытания двигателей, силовых агрегатов и их компонентов.",
+        "isPartOf": {
+            "@type": "WebSite",
+            "name": "NM Engineering",
+            "url": "https://nm-engineering.tech"
+        }
+    }
+    </script>
 </head>
 <body>
+    <a class="skip-link" href="#main">Перейти к основному содержанию</a>
     <!--header-->
     <header class="header">
-        <a href="index.html" class="header-logo">
+        <a href="index.html" class="header-logo" aria-label="NM Engineering — на главную">
             <svg width="125" height="36" viewBox="0 0 125 36" fill="none" xmlns="http://www.w3.org/2000/svg">
                 <path d="M103.115 3.15657L124.398 16.4367V29.6868H116.417L103.115 21.3988V29.6868H95.1337L81.8337 21.3988V29.6868H71.1921V3.15657L81.8337 3.15657L92.4733 9.79661V3.15657L103.115 3.15657Z" fill="#FF0000"/>
                 <path d="M68.5307 3.15652V29.6868H60.5495L47.2475 21.3987V29.6868H36.6079L36.6079 3.15652L47.2475 3.15652L57.8891 9.79657V3.15652L68.5307 3.15652Z" fill="#FF0000"/>
@@ -55,7 +83,7 @@
                 </defs>
             </svg>
         </a>
-        <nav class="header-nav">
+        <nav class="header-nav" aria-label="Основная навигация">
             <a href="index.html#products" class="label header-nav__link">
                 Продукция
             </a>
@@ -80,12 +108,12 @@
                 Обсудить задачу
             </a>
         </div>
-        <button class="button header-burger__btn" type="button" aria-expanded="false" aria-controls="header-menu">
+        <button class="button header-burger__btn" type="button" aria-expanded="false" aria-controls="header-menu" aria-label="Открыть меню">
             Меню
         </button>
     </header>
 
-    <nav class="header-menu" id="header-menu">
+    <nav class="header-menu" id="header-menu" aria-label="Мобильное меню">
         <a class="heading-h4 header-menu__link" href="index.html#products">
             Продукция
         </a>
@@ -146,6 +174,7 @@
         </div>
     </nav>
 
+    <main id="main">
         <!--about hero section-->
     <section class="frame about-hero">
         <div class="frame__inner about-hero__inner">
@@ -168,7 +197,7 @@
                 </div>
             </div>
             <div class="media about-hero__media">
-                <img src="assets/img/about-hero.png" alt="Силовой агрегат на производстве">
+                <img src="assets/img/about-hero.png" alt="Силовой агрегат на производстве" width="1232" height="420" fetchpriority="high" decoding="async">
                 <span class="corner corner--tl"></span>
                 <span class="corner corner--br"></span>
             </div>
@@ -890,32 +919,36 @@
                     Технический запрос // NM Engineering
                 </h3>
                 <div class="contact__fields">
-                    <input class="label contact__field" type="text" name="name" placeholder="01 // Имя и название компании">
-                    <input class="label contact__field" type="text" name="contact" placeholder="02 // Телефон, email или telegram для связи">
-                    <select class="label contact__field contact__select" name="area">
+                    <label class="sr-only" for="about-contact-name">Имя и название компании</label>
+                    <input class="label contact__field" id="about-contact-name" type="text" name="name" autocomplete="name" placeholder="01 // Имя и название компании" required>
+                    <label class="sr-only" for="about-contact-reach">Телефон, email или Telegram для связи</label>
+                    <input class="label contact__field" id="about-contact-reach" type="text" name="contact" autocomplete="email" placeholder="02 // Телефон, email или telegram для связи" required>
+                    <label class="sr-only" for="about-contact-area">Направление</label>
+                    <select class="label contact__field contact__select" id="about-contact-area" name="area" required>
                         <option value="">
                             03 // Выберите направление
                         </option>
-                        <option>
+                        <option value="automotive">
                             NM Automotive
                         </option>
-                        <option>
+                        <option value="marine">
                             NM Marine
                         </option>
-                        <option>
+                        <option value="aviation">
                             NM Aviation
                         </option>
-                        <option>
+                        <option value="industrial">
                             NM Industrial
                         </option>
-                        <option>
+                        <option value="components">
                             NM Components
                         </option>
                     </select>
-                    <textarea class="label contact__area" name="task" placeholder="04 // Описание технической задачи"></textarea>
+                    <label class="sr-only" for="about-contact-task">Описание технической задачи</label>
+                    <textarea class="label contact__area" id="about-contact-task" name="task" placeholder="04 // Описание технической задачи" required></textarea>
                 </div>
-                <label class="label contact__consent">
-                    <input type="checkbox" name="consent" required>
+                <label class="label contact__consent" for="about-contact-consent">
+                    <input id="about-contact-consent" type="checkbox" name="consent" required>
                     Отправляя запрос, вы соглашаетесь на обработку персональных данных.
                 </label>
                 <button class="btn button btn--primary btn--block" type="submit">
@@ -925,13 +958,15 @@
         </div>
     </section>
 
+    </main>
+
     <div class="spacer"></div>
 
     <!--footer-->
     <footer class="frame footer">
         <div class="frame__inner footer-main">
             <div class="footer-brand">
-                <a class="footer-logo" href="index.html">
+                <a class="footer-logo" href="index.html" aria-label="NM Engineering — на главную">
                     <img src="assets/img/footer-symbol.svg" alt="" width="33" height="33">
                     <img src="assets/img/footer-wordmark.svg" alt="NM Engineering" width="88" height="28">
                 </a>
@@ -1017,9 +1052,9 @@
             </div>
         </div>
     </footer>
-    <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"></script>
-    <script src="assets/js/smooth-scroll.js"></script>
-    <script src="assets/js/header.js"></script>
-    <script src="assets/js/about-vacancies.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js" defer></script>
+    <script src="assets/js/smooth-scroll.js" defer></script>
+    <script src="assets/js/header.js" defer></script>
+    <script src="assets/js/about-vacancies.js" defer></script>
 </body>
 </html>

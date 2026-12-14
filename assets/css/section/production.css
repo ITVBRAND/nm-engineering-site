@@ -92,4 +92,8 @@
         border-radius: 4px;
     }
 
+    .production-card__text {
+        max-width: 256px;
+    }
+
 }
