@@ -107,7 +107,7 @@
     .team__inner {
         gap: 32px;
 
-        padding: 48px 0 24px;
+        padding: 48px 0;
     }
 
     .team__grid {
@@ -127,7 +127,21 @@
     }
 
     .team-approach__index {
-        width: 48px;
+        width: 32px;
+    }
+
+    .team-approach__item {
+        gap: 16px;
+        padding-block: 14px;
+    }
+
+    .team-approach__note {
+        max-width: 100%;
+        margin-top: 24px;
+    }
+
+    .team-approach__intro {
+        gap: 16px;
     }
 
 }

@@ -53,6 +53,10 @@
 
 @media screen and (max-width: 1024px) {
 
+    .journal-card {
+        gap: 0;
+    }
+
     .journal__inner {
         gap: 32px;
 
@@ -65,7 +69,20 @@
     }
 
     .journal-card__media {
+        margin-bottom: 24px;
         height: 220px;
+    }
+
+    .journal-card__meta {
+        margin-bottom: 16px;
+    }
+
+    .journal-card__title {
+        margin-bottom: 16px;
+    }
+
+    .journal-card__text {
+        margin-bottom: 26px;
     }
 
 }

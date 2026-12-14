@@ -247,4 +247,19 @@
         height: 24px;
     }
 
+    .footer-contacts__item {
+        gap: 6px;
+    }
+
+    .footer-contacts__group {
+        gap: 16px;
+    }
+
+    .footer-legal__agency {
+        gap: 8px;
+    }
+
+    .footer-socials {
+        gap: 8px;
+    }
 }

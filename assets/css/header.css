@@ -79,6 +79,10 @@ body {
     display: none;
 }
 
+.header-menu__btn {
+    padding: 14px 16px;
+}
+
 @media screen and (max-width: 1024px) {
 
     body {
@@ -146,7 +150,6 @@ body {
         position: fixed;
         top: 64px;
         right: 0;
-        bottom: 0;
         left: 0;
         z-index: 25;
 
@@ -154,8 +157,15 @@ body {
         flex-direction: column;
         gap: 18px;
 
+        box-sizing: border-box;
+        height: calc(100dvh - 64px);
+        max-height: calc(100svh - 64px);
+        min-height: 0;
         padding: 36px 20px 32px;
-        overflow: auto;
+        overflow-x: hidden;
+        overflow-y: auto;
+        overscroll-behavior-y: contain;
+        -webkit-overflow-scrolling: touch;
 
         background-color: var(--clr-back-primary);
         border-top: 1px solid var(--clr-border-default);

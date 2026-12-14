@@ -77,11 +77,22 @@
     }
 
     .projects-card__media {
-        height: 220px;
+        height: 100%;
     }
 
     .projects-card__facts {
+        padding-block: 16px;
+
         grid-template-columns: 72px 1fr;
+        gap: 8px 12px;
+    }
+
+    .projects-card {
+        gap: 24px;
+    }
+
+    .projects-card__text {
+        padding-block: 0;
     }
 
 }

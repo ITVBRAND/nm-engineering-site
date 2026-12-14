@@ -80,6 +80,7 @@
     border: none;
     border-bottom: 1px solid var(--clr-text-muted);
     border-radius: 0;
+    outline: none;
 }
 
 .contact__field::placeholder,
@@ -87,9 +88,17 @@
     color: var(--clr-text-secondary);
 }
 
+.contact__field:focus {
+    border-bottom: 1px solid var(--clr-brand-red);
+}
+
 .contact__area {
     min-height: calc(88 / 1440 * 100vw);
     resize: vertical;
+}
+
+.contact__area:focus {
+    border-bottom: 1px solid var(--clr-brand-red);
 }
 
 .contact__select {
@@ -160,6 +169,30 @@
         width: 15px;
         height: 15px;
         margin-top: 2px;
+    }
+
+    .contact__copy {
+        gap: 0;
+    }
+
+    .contact__title {
+        margin: 16px 0 24px;
+    }
+
+    .contact__info {
+        gap: 32px;
+    }
+
+    .contact__methods {
+        gap: 24px;
+    }
+
+    .contact__label {
+        margin-bottom: 4px;
+    }
+
+    .contact__form {
+        gap: 32px;
     }
 
 }
