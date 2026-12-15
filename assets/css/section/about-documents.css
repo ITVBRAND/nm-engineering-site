@@ -50,6 +50,7 @@
 
 .about-doc-card__btn {
     margin-top: auto;
+    justify-content: center;
 }
 
 .about-doc-card__btn::before {

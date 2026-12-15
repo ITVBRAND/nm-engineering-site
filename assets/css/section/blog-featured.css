@@ -9,7 +9,7 @@
 
 .blog-featured__media {
     flex: 1;
-    min-height: calc(420 / 1440 * 100vw);
+    max-height: calc(420 / 1440 * 100vw);
 }
 
 .blog-featured__copy {

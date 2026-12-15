@@ -14,8 +14,6 @@
     display: flex;
     flex-direction: column;
     gap: calc(12 / 1440 * 100vw);
-
-    max-width: calc(487 / 1440 * 100vw);
 }
 
 .blog-hero__title {

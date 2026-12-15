@@ -52,7 +52,7 @@
     width: calc(15 / 1440 * 100vw);
     height: calc(15 / 1440 * 100vw);
 
-    background-image: url(../img/plus_black.svg);
+    background-image: url(../../img/plus_black.svg);
     background-repeat: no-repeat;
     background-size: cover;
     background-position: center;
@@ -69,7 +69,7 @@
 }
 
 .blog-filter--active::before {
-    background-image: url(../img/plus.svg);
+    background-image: url(../../img/plus.svg);
 }
 
 .blog-filter--active:hover {
@@ -111,6 +111,10 @@
     .blog-filter::before {
         width: 15px;
         height: 15px;
+    }
+
+    .blog-filters__group {
+        gap: 10px;
     }
 
 }

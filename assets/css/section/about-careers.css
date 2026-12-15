@@ -179,3 +179,15 @@
     }
 
 }
+
+@media screen and (max-width: 768px) {
+
+    .about-vacancy__head {
+        gap: 8px;
+    }
+
+    .about-vacancy__panel {
+        gap: 16px;
+    }
+
+}

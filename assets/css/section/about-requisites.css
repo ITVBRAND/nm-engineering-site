@@ -15,6 +15,7 @@
 .about-requisites__intro {
     display: flex;
     flex-direction: column;
+    align-items: flex-start;
     gap: calc(22 / 1440 * 100vw);
 
     width: calc(502 / 1440 * 100vw);
@@ -80,6 +81,14 @@
         gap: 8px;
 
         padding-block: 12px;
+    }
+
+}
+
+@media screen and (max-width: 768px) {
+
+    .about-requisites__list {
+        width: 100%;
     }
 
 }
