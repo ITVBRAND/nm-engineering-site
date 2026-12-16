@@ -1,0 +1,14 @@
+/*smooth-scroll*/
+
+html.lenis,
+html.lenis body {
+    height: auto;
+}
+
+.lenis.lenis-smooth {
+    scroll-behavior: auto;
+}
+
+html.has-lenis [id] {
+    scroll-margin-top: calc(56 / 1440 * 100vw);
+}
